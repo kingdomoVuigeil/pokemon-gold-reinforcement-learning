@@ -1,0 +1,9 @@
+{
+  "reason": "Keep the terrain-aware return guide and continue trial 008's checkpoint so new route knowledge is retained. A training episode reached the rival trainer battle but stalled after the general damage budget had already been consumed by wild encounters. Add a separate, modest capped reward for actual trainer-opponent HP reduction; leave wild-battle reward capped to discourage grinding. This is a new 20-minute trial, still requiring canonical egg-return success. See reports/inspection_007.txt.",
+  "parent_model": "./runs/008_trial/model.zip",
+  "duration_seconds": 1200,
+  "learning_rate": 0.0001,
+  "ent_coef": 0.006,
+  "trainer_damage_reward": 0.05,
+  "trainer_damage_reward_cap": 200
+}

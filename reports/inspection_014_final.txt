@@ -1,0 +1,9 @@
+TRIAL014 FINAL REVIEW — 2 NOVEMBER, 09:47 BERLIN
+
+The longer3365-second training chunk completed at09:33:06; final canonical evaluation finished09:34:25. The supervisor exited normally and started no further training, meeting the09:35 cutoff.
+
+Actual result: both sampled games delivered the Mystery Egg to Elm, at actions3298 and3877. Both deterministic early policies still stalled outside Elm's lab with no starter. Overall2/4deliveries, zero badges, maximum level7, fixed objective49.1325. Inspected frames4097 and8192: both sampled players reach Elm and remain there, with dialogue/repeated interactions; the named delivery flags and action timestamps establish the quest completion. All2049MP4frames decoded successfully.
+
+The longer run retained the first-quest skill but did not demonstrate later-game progress. Trial013 remains the selected earlier checkpoint because both have the same primary milestones and013 has the slightly higher secondary fixed objective; this small score difference is not a claim of better general reliability. All final and interim checkpoints remain preserved. The selected agent is being checked once on fresh seeds2400–2403 before the report is finalized, and that result must be reported even if poorer.
+
+Total completed training across14chunks: approximately6.03hours and18,429,080new emulator actions, counting all training branches. This excludes baseline/diagnostic evaluation and scripted teaching preparation. Prepared starts and teacher demonstrations are clearly separated from canonical neural-policy results. No sibling Red-project changes were made.

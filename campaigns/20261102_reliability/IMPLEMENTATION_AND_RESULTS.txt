@@ -1,0 +1,53 @@
+POKEMON GOLD — IMPLEMENTATION AND RESULTS
+Current status: finished
+
+Implemented in the Gold project only. Original overnight checkpoints and source files remain unchanged.
+Changes: targeted early-game practice; 211 read-only context features; corrective labels on learner-visited states; full-network imitation plus PPO rehearsal; separate return-policy refinement; balanced naming confirmation examples; strict held-out gates; gated Violet City and first-badge objectives.
+All evaluation actions come from neural policies. Training teachers are explicit, separate, and do not act during evaluation.
+Legacy checkpoints and the earlier candidates with 208 or 209 context inputs remain replayable. Nine regression checks passed, including checkpoint migration, read-only observations, naming confirmation, promotion gates and resuming saved partial checkpoints.
+
+ASSESSMENT RESULTS
+assessments\baseline_batch1 — baseline
+Deterministic 0/20; sampled 15/20; badges 0.
+Target: egg_delivery
+Change notes: .\campaigns\20261102_reliability\assessments\baseline_batch1\notes.txt
+
+assessments\candidate_batch1 — heldout
+Deterministic 13/20; sampled 16/20; badges 0.
+Target: egg_delivery
+Change notes: .\campaigns\20261102_reliability\assessments\candidate_batch1\notes.txt
+
+runs\001\development_001 — development
+Deterministic 1/4; sampled 4/4; badges 0.
+Target: egg_delivery
+Change notes: .\campaigns\20261102_reliability\runs\001\development_001\notes.txt
+
+runs\001\development_return_001 — REJECTED OBSOLETE-DATA CHECKPOINT
+Deterministic 0/4; sampled 0/4; badges 0.
+Target: egg_delivery
+Change notes: .\campaigns\20261102_reliability\runs\001\development_return_001\notes.txt
+
+runs\001\development_return_001_0860b268 — development
+Deterministic 3/4; sampled 4/4; badges 0.
+Target: egg_delivery
+Change notes: .\campaigns\20261102_reliability\runs\001\development_return_001_0860b268\notes.txt
+
+runs\001\development_return_001_64d96653 — development
+Deterministic 4/4; sampled 4/4; badges 0.
+Target: egg_delivery
+Change notes: .\campaigns\20261102_reliability\runs\001\development_return_001_64d96653\notes.txt
+
+PROMOTION DECISION
+Continue improving early quest; do not train longer or move to badges yet
+The observed 90% gate is an operational threshold, not proof of a true 90% success rate. Intervals are in evaluation.json.
+
+HOW TO WATCH
+Open index.html for every completed evaluation video and its text notes.
+Use Open improvement results.cmd in the Gold project folder.
+Start/Stop/Resume improvements.cmd control the bounded local experiment; no recurring overnight automation was created.
+
+HONEST LIMITS
+Tests begin from prepared New Bark situations with no Pokemon or badges, after the scripted initial introduction. This is not a from-title-screen or full-game benchmark.
+Batch1 contains15 outdoor New Bark starts and5 starts inside the player house, reached by ordinary preparation buttons. This broader start distribution exposed weak house/menu recovery.
+Development samples were used for diagnosis and model selection; held-out candidate models were frozen before their assessment. Teacher success and imitation accuracy are not gameplay success.
+Failed teachers and interrupted checkpoints are preserved and explicitly rejected. The old baseline assessment was restarted after maintenance; partial recordings remain on disk but are not counted twice.

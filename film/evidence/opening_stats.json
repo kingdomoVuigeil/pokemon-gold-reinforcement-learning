@@ -1,0 +1,12 @@
+{
+  "scope": "Completed canonical policy-search trials in the final seven-hour window, across four source revisions; excludes 19 interrupted trials and all saved-state diagnostics.",
+  "completed_trials": 228,
+  "hall_finishes": 56,
+  "emulator_frames": 419443488,
+  "emulated_hours": 1950.7275357055664,
+  "actions": 17476812,
+  "frame_rate_basis": "Recorded emulated_seconds, corresponding to 4194304 / 70224 = 59.7275005696 emulator frames per second.",
+  "wall_window_hours": 7,
+  "workers": 5,
+  "interrupted_trials_excluded": 19
+}

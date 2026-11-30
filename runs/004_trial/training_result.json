@@ -1,0 +1,9 @@
+{
+  "elapsed_seconds": 1200.0310000000754,
+  "total_steps": 6851408,
+  "new_steps": 1000112,
+  "updates": 3558,
+  "model": ".\\runs\\004_trial\\model.zip",
+  "device": "cuda",
+  "finished": "2026-11-02T05:19:46.075529+01:00"
+}

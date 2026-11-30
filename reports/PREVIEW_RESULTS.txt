@@ -1,0 +1,122 @@
+POKEMON GOLD — RESULTS PREVIEW
+Generated: 2026-11-02T09:46:11.579619+01:00
+
+Best recorded canonical policy: runs\013_trial
+Mystery Egg delivered: 2/4 games (2/2 sampled, 0/2 deterministic).
+Starters: 2/4. Mystery Eggs obtained: 2/4. Maximum badges: 0.
+Completed training chunks: 14. Combined training time: 6.03 hours. New emulator actions across all branches: 18,429,080.
+This is early-quest learning, not a policy that beats Pokemon Gold. Later menus and wandering remain visible.
+Videos are actual neural-policy gameplay at 24x game speed without audio. Each canonical test starts outside the house in New Bark with no Pokemon, runs8192 actions and has no game resets.
+Training started from scratch in this separate Gold project. Later experiments used prepared curriculum states, explicit scripted teaching data and two learned neural policies with a hand-designed story-stage switch. Scripted teacher videos are training data, not agent results.
+The return specialist may initialize its own observation memory at handoff; this does not alter game RAM or the global score/milestone ledger.
+Four fixed seeds are diagnostic, not a broad generalization guarantee. The deterministic and sampled policies can behave very differently.
+The sibling PokemonRedExperiments project was not changed.
+
+Best full four-game video: .\runs\013_trial\evaluation.mp4
+Best change notes: .\runs\013_trial\notes.txt
+Best model checkpoint: .\runs\013_trial\model.zip
+
+runs\001_trial
+Starters 2/4; egg obtained 0/4; delivered 0/4; badges 0; max level 5.
+Video: .\runs\001_trial\evaluation.mp4
+Changes and observations: .\runs\001_trial\notes.txt
+
+runs\002_trial
+Starters 2/4; egg obtained 0/4; delivered 0/4; badges 0; max level 5.
+Video: .\runs\002_trial\evaluation.mp4
+Changes and observations: .\runs\002_trial\notes.txt
+
+runs\003_trial\checks\043min
+Starters 2/4; egg obtained 2/4; delivered 0/4; badges 0; max level 5.
+Video: .\runs\003_trial\checks\043min\evaluation.mp4
+Changes and observations: .\runs\003_trial\checks\043min\notes.txt
+
+runs\003_trial
+Starters 4/4; egg obtained 2/4; delivered 0/4; badges 0; max level 5.
+Video: .\runs\003_trial\evaluation.mp4
+Changes and observations: .\runs\003_trial\notes.txt
+
+runs\004_trial
+Starters 2/4; egg obtained 0/4; delivered 0/4; badges 0; max level 12.
+Video: .\runs\004_trial\evaluation.mp4
+Changes and observations: .\runs\004_trial\notes.txt
+
+runs\005_trial
+Starters 4/4; egg obtained 0/4; delivered 0/4; badges 0; max level 8.
+Video: .\runs\005_trial\evaluation.mp4
+Changes and observations: .\runs\005_trial\notes.txt
+
+runs\006_trial
+Starters 2/4; egg obtained 1/4; delivered 0/4; badges 0; max level 11.
+Video: .\runs\006_trial\evaluation.mp4
+Changes and observations: .\runs\006_trial\notes.txt
+
+runs\007_trial
+Starters 4/4; egg obtained 1/4; delivered 0/4; badges 0; max level 6.
+Video: .\runs\007_trial\evaluation.mp4
+Changes and observations: .\runs\007_trial\notes.txt
+
+runs\008_trial
+Starters 4/4; egg obtained 2/4; delivered 0/4; badges 0; max level 5.
+Video: .\runs\008_trial\evaluation.mp4
+Changes and observations: .\runs\008_trial\notes.txt
+
+runs\009_trial
+Starters 2/4; egg obtained 2/4; delivered 0/4; badges 0; max level 7.
+Video: .\runs\009_trial\evaluation.mp4
+Changes and observations: .\runs\009_trial\notes.txt
+
+runs\010_trial\checks\imitation_only
+Starters 4/4; egg obtained 0/4; delivered 0/4; badges 0; max level 7.
+Video: .\runs\010_trial\checks\imitation_only\evaluation.mp4
+Changes and observations: .\runs\010_trial\checks\imitation_only\notes.txt
+
+runs\010_trial
+Starters 2/4; egg obtained 0/4; delivered 0/4; badges 0; max level 5.
+Video: .\runs\010_trial\evaluation.mp4
+Changes and observations: .\runs\010_trial\notes.txt
+
+runs\011_trial\checks\after_house_exit
+Starters 2/4; egg obtained 2/4; delivered 0/4; badges 0; max level 9.
+Video: .\runs\011_trial\checks\after_house_exit\evaluation.mp4
+Changes and observations: .\runs\011_trial\checks\after_house_exit\notes.txt
+
+runs\011_trial\checks\imitation_only
+Starters 2/4; egg obtained 2/4; delivered 0/4; badges 0; max level 6.
+Video: .\runs\011_trial\checks\imitation_only\evaluation.mp4
+Changes and observations: .\runs\011_trial\checks\imitation_only\notes.txt
+
+runs\011_trial
+Starters 2/4; egg obtained 2/4; delivered 0/4; badges 0; max level 6.
+Video: .\runs\011_trial\evaluation.mp4
+Changes and observations: .\runs\011_trial\notes.txt
+
+runs\012_trial\checks\012min
+Starters 2/4; egg obtained 2/4; delivered 1/4; badges 0; max level 7.
+Video: .\runs\012_trial\checks\012min\evaluation.mp4
+Changes and observations: .\runs\012_trial\checks\012min\notes.txt
+
+runs\012_trial\checks\local_memory
+Starters 2/4; egg obtained 2/4; delivered 2/4; badges 0; max level 8.
+Video: .\runs\012_trial\checks\local_memory\evaluation.mp4
+Changes and observations: .\runs\012_trial\checks\local_memory\notes.txt
+
+runs\012_trial
+Starters 2/4; egg obtained 2/4; delivered 0/4; badges 0; max level 6.
+Video: .\runs\012_trial\evaluation.mp4
+Changes and observations: .\runs\012_trial\notes.txt
+
+runs\013_trial
+Starters 2/4; egg obtained 2/4; delivered 2/4; badges 0; max level 8.
+Video: .\runs\013_trial\evaluation.mp4
+Changes and observations: .\runs\013_trial\notes.txt
+
+runs\014_trial\checks\027min
+Starters 2/4; egg obtained 2/4; delivered 2/4; badges 0; max level 7.
+Video: .\runs\014_trial\checks\027min\evaluation.mp4
+Changes and observations: .\runs\014_trial\checks\027min\notes.txt
+
+runs\014_trial
+Starters 2/4; egg obtained 2/4; delivered 2/4; badges 0; max level 7.
+Video: .\runs\014_trial\evaluation.mp4
+Changes and observations: .\runs\014_trial\notes.txt

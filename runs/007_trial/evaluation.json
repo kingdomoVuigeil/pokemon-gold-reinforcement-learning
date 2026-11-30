@@ -1,0 +1,202 @@
+{
+  "model": ".\\runs\\007_trial\\model.zip",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 5,
+      "y": 3,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "experience_gain": 135,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 22,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 6361,
+      "objective": 39.22,
+      "shaped_return": 0.29999999999906657,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 3,
+        "left": 12,
+        "right": 1201,
+        "up": 10,
+        "a": 53,
+        "b": 6913,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 5,
+      "y": 3,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "experience_gain": 135,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 20,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 7047,
+      "objective": 39.2,
+      "shaped_return": 0.009999999998705716,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 3,
+        "left": 11,
+        "right": 511,
+        "up": 13,
+        "a": 53,
+        "b": 7601,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_30",
+      "x": 6,
+      "y": 51,
+      "starter": true,
+      "party": 1,
+      "max_level": 6,
+      "level_sum": 6,
+      "experience_gain": 179,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 1,
+      "enemy_damage_total": 91,
+      "return_progress_max": 2.8461538461538463,
+      "badges": 0,
+      "story_count": 2,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM",
+        "EVENT_GOT_MYSTERY_EGG_FROM_MR_POKEMON"
+      ],
+      "unique_tiles": 627,
+      "unique_maps": 7,
+      "visited_maps": [
+        "CHERRYGROVE_CITY",
+        "CHERRYGROVE_EVOLUTION_SPEECH_HOUSE",
+        "ELMS_LAB",
+        "MR_POKEMONS_HOUSE",
+        "NEW_BARK_TOWN",
+        "ROUTE_29",
+        "ROUTE_30"
+      ],
+      "deaths": 0,
+      "idle_steps": 20,
+      "objective": 78.27,
+      "shaped_return": 39.06199999999744,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 1704,
+        "left": 1521,
+        "right": 667,
+        "up": 1292,
+        "a": 776,
+        "b": 1453,
+        "start": 779
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_30",
+      "x": 14,
+      "y": 21,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "experience_gain": 135,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 272,
+      "unique_maps": 5,
+      "visited_maps": [
+        "CHERRYGROVE_CITY",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "ROUTE_29",
+        "ROUTE_30"
+      ],
+      "deaths": 0,
+      "idle_steps": 91,
+      "objective": 47.72,
+      "shaped_return": 9.174000000000957,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 216,
+        "left": 6983,
+        "right": 226,
+        "up": 184,
+        "a": 136,
+        "b": 387,
+        "start": 60
+      }
+    }
+  ],
+  "mean_objective": 51.1025,
+  "starter_rate": 1.0,
+  "mean_story": 1.25,
+  "max_badges": 0,
+  "max_level": 6,
+  "mean_maps": 4.0,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\007_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 69.51599999994505,
+  "finished": "2026-11-02T06:25:16.268341+01:00"
+}

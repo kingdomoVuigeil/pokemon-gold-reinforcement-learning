@@ -1,0 +1,126 @@
+{
+  "model": null,
+  "games": [
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 4,
+      "y": 3,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 89,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 1518,
+      "objective": 39.89,
+      "shaped_return": 9.10999999999808,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "PLAYERS_HOUSE_1F",
+      "x": 4,
+      "y": 6,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 136,
+      "unique_maps": 3,
+      "visited_maps": [
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "PLAYERS_HOUSE_2F"
+      ],
+      "deaths": 0,
+      "idle_steps": 76,
+      "objective": 7.36,
+      "shaped_return": -1.5759999999999925,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 13,
+      "y": 7,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 109,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 1030,
+      "objective": 3.09,
+      "shaped_return": -4.905999999999622,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 3,
+      "y": 8,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 112,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 120,
+      "objective": 3.12,
+      "shaped_return": -4.317999999999639,
+      "start_state": "new_bark.state"
+    }
+  ],
+  "mean_objective": 13.365,
+  "starter_rate": 0.25,
+  "mean_story": 0.25,
+  "max_badges": 0,
+  "max_level": 5,
+  "mean_maps": 1.75,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "random",
+    "random",
+    "random",
+    "random"
+  ],
+  "video": ".\\runs\\000_random_baseline\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 37.56200000003446,
+  "finished": "2026-11-02T03:04:39.761906+01:00"
+}

@@ -1,0 +1,7 @@
+TRIAL 008 — REVIEWED 2 NOVEMBER, ABOUT 07:04 BERLIN
+
+Canonical evaluation: all four games obtained starters. Both sampled games obtained the Mystery Egg; neither returned it to Elm. Both greedy games stalled on Route 29, with zero battle experience gained. Sampled games gained only 22 battle XP. No badges, no completed rival encounter, no egg return. Mean objective 64.2225 remains below trial 003's 66.35; neither number is a gameplay success criterion.
+
+Inspected the recorded grid at actions 4097 and 8192. Greedy game 2 is visibly stuck at a wild-battle menu. Greedy game 1 remains in Route 29 grass. The sampled games finish on Route 30. The MP4 was fully decoded during evaluation; the complete video and run-specific changes are in runs/008_trial.
+
+Trial 009 already continues 008 with a separate capped trainer-damage reward, to address the rival battle after wild damage consumes its reward budget. This is still unproven. Repeated return-curriculum PPO trials have not completed the quest. Prepare an explicitly labeled scripted demonstration using ordinary button presses, then consider an imitation warm-start with early-game behavior preservation before another PPO trial. The demonstration must never be reported as neural-policy success. All evaluations remain unassisted, from canonical New Bark.

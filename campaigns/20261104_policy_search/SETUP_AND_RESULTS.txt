@@ -1,0 +1,20 @@
+POKEMON GOLD POLICY SEARCH
+
+{
+  "session": ".\\campaigns\\20261104_policy_search\\sessions\\20261104_003226_d359fe",
+  "workers": 5,
+  "goal": "Elite Four + Lance / Hall of Fame",
+  "training_type": "Adaptive policy-parameter search, frozen neural weights",
+  "validation": "11 objective tests + 13 policy tests + 5 coordinator tests; actual 50 short control trials with five new successor PIDs; live Start/Stop/resume and duplicate-start rejection verified.",
+  "limitations": "No full-game completion demonstrated. Previously selected model has no badges. Experimental later model previously reached Violet in 0/8 checks; it is a search candidate only.",
+  "controls": "http://127.0.0.1:8791/policy-search",
+  "shared_journal": ".\\campaigns\\20261104_policy_search\\SHARED_LOG.txt"
+}
+
+Five local workers run in parallel. Each finishes five recorded fresh-start trials, exits, then is replaced by a fresh process that reads the shared objective journal and completed batches. This continues until Stop or a resource/failure pause.
+
+Every trial keeps its MP4, notes.txt, immutable metrics, model/source hashes and end.state. Action budgets increase with verified progress. A budget-limited trial is not a completed game. Failed trials remain visible.
+
+Use Stop all five in the dashboard to preserve current games and stop. Continue search resumes unchanged code; New search creates a separate experiment after code changes. Source checkpoints and the sibling Pokemon project are preserved.
+
+Earlier real-game inspection found the hybrid lab-door bug and four other policies repeatedly talking to Elm after delivery. The hybrid fix exited in two actions in a diagnostic replay. A new source-frozen session now tests that fix and an experimental post-delivery handoff.

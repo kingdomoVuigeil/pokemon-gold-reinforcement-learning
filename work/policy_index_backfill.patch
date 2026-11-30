@@ -1,0 +1,53 @@
+*** Begin Patch
+*** Update File: ./policy_lab/common.py
+@@
+-            row = compact_run(read_json(source), source) if kind == 'runs' else compact_summary(read_json(source), source)
++            original = read_json(source)
++            row = compact_run(original, source) if kind == 'runs' else compact_summary(original, source)
+             if row:
+                 data[kind][str(source.relative_to(session))] = row
++                if kind == 'summaries':
++                    # A crash can occur after evaluation.json is saved but before
++                    # its completion event updates the index. Retries skip that
++                    # already-completed game, so the finished batch reconciles
++                    # all five immutable evaluations idempotently.
++                    for game in original['runs']:
++                        if not game.get('evaluation'):
++                            continue  # Legacy compact fixtures have no raw path.
++                        evidence = Path(game['evaluation']).resolve()
++                        if not evidence.is_relative_to(source.parent) or not evidence.is_file():
++                            raise ValueError('Batch run evidence must stay inside its generation')
++                        saved = read_json(evidence)
++                        if saved != game:
++                            raise ValueError('Batch run differs from its immutable evaluation')
++                        restored = compact_run(saved, evidence)
++                        if restored:
++                            data['runs'][str(evidence.relative_to(session))] = restored
+*** Update File: ./policy_lab/verify_coordinator.py
+@@
+-    def test_new_session_inherits_compact_prior_batches_with_original_provenance(self):
++    def test_completed_batch_backfills_a_missed_trial_event_without_double_counting(self):
++        session = self.folder / 'missed_trial_event'
++        self.assertFalse(evidence_index(session)['runs'])
++        rows = []
++        for number in range(1, 6):
++            path, row = self.trial(session, number)
++            row['evaluation'] = str(path)
++            write_json(path, row)
++            rows.append(row)
++            if number != 3:
++                update_evidence_index(session, evaluation=path)
++        self.assertEqual(len(evidence_index(session)['runs']), 4)
++        summary = session / 'lanes/hybrid/generation_0001/generation_summary.json'
++        write_json(summary, dict(completed=True, completed_runs=5, lane='hybrid', generation=1,
++            params={'temperature': .5}, aggregate_rank=[0, 1], finished=20, runs=rows))
++        originals = {row['evaluation']: Path(row['evaluation']).read_bytes() for row in rows}
++        update_evidence_index(session, summary=summary)
++        restored = evidence_index(session)['runs'].copy()
++        self.assertEqual(len(restored), 5)
++        update_evidence_index(session, summary=summary)
++        self.assertEqual(evidence_index(session)['runs'], restored)
++        self.assertTrue(all(Path(path).read_bytes() == raw for path, raw in originals.items()))
++
++    def test_new_session_inherits_compact_prior_batches_with_original_provenance(self):
+*** End Patch

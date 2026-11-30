@@ -1,0 +1,38 @@
+POKEMON GOLD — RELIABILITY IMPROVEMENTS
+Status: finished
+Teacher/mixed data and curriculum episode success are not neural evaluation. Development tests do not qualify for the long-run gate.
+
+assessments\baseline_batch1
+Deterministic: 0/20; sampled: 15/20; badges: 0
+Video: .\campaigns\20261102_reliability\assessments\baseline_batch1\recovery_1793619107\sampled_b1_01\rollout.mp4
+Change notes: .\campaigns\20261102_reliability\assessments\baseline_batch1\notes.txt
+
+assessments\baseline_batch1\recovery_1793619107
+Deterministic: 0/20; sampled: 15/20; badges: 0
+Video: .\campaigns\20261102_reliability\assessments\baseline_batch1\recovery_1793619107\sampled_b1_01\rollout.mp4
+Change notes: .\campaigns\20261102_reliability\assessments\baseline_batch1\recovery_1793619107\notes.txt
+
+assessments\candidate_batch1
+Deterministic: 13/20; sampled: 16/20; badges: 0
+Video: .\campaigns\20261102_reliability\assessments\candidate_batch1\deterministic_b1_00\rollout.mp4
+Change notes: .\campaigns\20261102_reliability\assessments\candidate_batch1\notes.txt
+
+runs\001\development_001
+Deterministic: 1/4; sampled: 4/4; badges: 0
+Video: .\campaigns\20261102_reliability\runs\001\development_001\deterministic_dev1_1\rollout.mp4
+Change notes: .\campaigns\20261102_reliability\runs\001\development_001\notes.txt
+
+runs\001\development_return_001
+Deterministic: 0/4; sampled: 0/4; badges: 0
+Video: .\campaigns\20261102_reliability\runs\001\development_return_001\deterministic_dev21_0\rollout.mp4
+Change notes: .\campaigns\20261102_reliability\runs\001\development_return_001\notes.txt
+
+runs\001\development_return_001_0860b268
+Deterministic: 3/4; sampled: 4/4; badges: 0
+Video: .\campaigns\20261102_reliability\runs\001\development_return_001_0860b268\deterministic_dev21_1\rollout.mp4
+Change notes: .\campaigns\20261102_reliability\runs\001\development_return_001_0860b268\notes.txt
+
+runs\001\development_return_001_64d96653
+Deterministic: 4/4; sampled: 4/4; badges: 0
+Video: .\campaigns\20261102_reliability\runs\001\development_return_001_64d96653\deterministic_dev21_0\rollout.mp4
+Change notes: .\campaigns\20261102_reliability\runs\001\development_return_001_64d96653\notes.txt

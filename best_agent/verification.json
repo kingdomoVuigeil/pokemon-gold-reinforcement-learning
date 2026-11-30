@@ -1,0 +1,21 @@
+{
+  "media_links_valid": true,
+  "checkpoint_hashes_match": true,
+  "clip_frames": 838,
+  "clip_metadata": {
+    "ffmpeg_version": "7.1-essentials_build-www.gyan.dev built with gcc 14.2.0 (Rev1, Built by MSYS2 project)",
+    "codec": "h264",
+    "pix_fmt": "yuv420p(progressive)",
+    "fps": 15.0,
+    "source_size": [
+      320,
+      320
+    ],
+    "size": [
+      320,
+      320
+    ],
+    "rotate": 0,
+    "duration": 55.87
+  }
+}

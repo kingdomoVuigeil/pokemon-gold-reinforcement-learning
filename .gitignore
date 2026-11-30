@@ -1,0 +1,14 @@
+.venv/
+.python/
+__pycache__/
+*.py[cod]
+*.gbc
+*.gb
+*.gba
+*.ram
+*.rtc
+.env
+.env.*
+local-runs/
+Thumbs.db
+.DS_Store

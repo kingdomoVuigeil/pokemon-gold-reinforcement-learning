@@ -1,0 +1,131 @@
+COMBAT AND QUEST RECOVERY - POKEMON GOLD
+
+Selected model: 74/80 egg deliveries. Deterministic 36/40; sampled 38/40. Badges: 0.
+The selected fighting policy still has a known depleted-move stall. Resource-handling replacements were rejected when their gameplay or escape behavior regressed. No gym skill is established.
+Cause: the earlier demonstration teacher explicitly selected RUN in wild battles. Rehearsal therefore reinforced fleeing.
+Implemented: a separate learned battle policy; read-only HP/PP/menu/move inputs; fight demonstrations and menu corrections; obsolete battle labels excluded from navigation rehearsal; explicit battle win/flee/loss counters; house/menu DAgger; frozen quest checks and gated Violet City/first-badge progression.
+All evaluation actions are selected by neural policies. No teacher, action mask, forced Fight button, health edit, teleport or story edit is used in policy playback.
+Combat checks use prepared wild encounters, with training and check states separate. Repeated diagnostics are not evidence of gym skill. Quest reliability requires full playthroughs from zero Pokemon, in both modes.
+A completed budget, high practice success or large shaped reward is not a successful full game. Each evaluation includes decoded MP4s and plain-text notes. Previous checkpoints are preserved.
+
+SESSION 20261102_201633_f12eec: stopped
+Measuring quest reliability on 20 fresh starts in each action mode.
+Changes: .\dashboard\jobs\20261102_201633_f12eec\notes.txt
+combat_baseline (combat_diagnostic_baseline)
+Deterministic 3/12; sampled 2/12; battles 5 won, 10 fled, 0 lost, 10 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_201633_f12eec\combat_baseline\deterministic_test_01\rollout.mp4
+Notes: .\dashboard\jobs\20261102_201633_f12eec\combat_baseline\notes.txt
+
+combat_check_1 (combat_diagnostic)
+Deterministic 12/12; sampled 12/12; battles 24 won, 0 fled, 0 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_201633_f12eec\combat_check_1\deterministic_test_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_201633_f12eec\combat_check_1\notes.txt
+
+quest_development (development)
+Deterministic 1/4; sampled 4/4; battles 56 won, 0 fled, 6 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_201633_f12eec\quest_development\deterministic_20261102_201633_f12eec_dev_1\rollout.mp4
+Notes: .\dashboard\jobs\20261102_201633_f12eec\quest_development\notes.txt
+
+
+SESSION 20261102_203450_9f7d10: stopped
+Confirming quest reliability on a second disjoint cohort.
+Changes: .\dashboard\jobs\20261102_203450_9f7d10\notes.txt
+assessments/candidate_batch1 (heldout)
+Deterministic 19/20; sampled 18/20; battles 351 won, 0 fled, 51 lost, 0 healthy escapes; badges 0
+19 distinct saved starts; duplicate saves disqualify this cohort from progression gating
+Video: .\dashboard\jobs\20261102_203450_9f7d10\assessments\candidate_batch1\deterministic_20261102_203450_9f7d10_quest_b1_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_203450_9f7d10\assessments\candidate_batch1\notes.txt
+
+quest_development (development_repeat)
+Deterministic 4/4; sampled 4/4; battles 75 won, 0 fled, 6 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_203450_9f7d10\quest_development\deterministic_20261102_203450_9f7d10_dev_0\rollout.mp4
+Notes: .\dashboard\jobs\20261102_203450_9f7d10\quest_development\notes.txt
+
+
+SESSION 20261102_205118_c127c4: stopped
+Frozen model: cohort 2/2, 20 unique starts in each action mode.
+Changes: .\dashboard\jobs\20261102_205118_c127c4\notes.txt
+assessments/candidate_batch1 (heldout)
+Deterministic 18/20; sampled 19/20; battles 367 won, 0 fled, 28 lost, 0 healthy escapes; badges 0
+20 distinct saved starts
+Video: .\dashboard\jobs\20261102_205118_c127c4\assessments\candidate_batch1\deterministic_20261102_205118_c127c4_confirmation_b1_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_205118_c127c4\assessments\candidate_batch1\notes.txt
+
+
+SESSION 20261102_210711_aede76: complete
+Resource handling tested; further correction needed.
+Changes: .\dashboard\jobs\20261102_210711_aede76\notes.txt
+combat_regression (combat_resource_regression)
+Deterministic 12/12; sampled 12/12; battles 24 won, 0 fled, 0 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_210711_aede76\combat_regression\deterministic_test_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_210711_aede76\combat_regression\notes.txt
+
+quest_development (development_repeat)
+Deterministic 3/4; sampled 2/4; battles 66 won, 2 fled, 3 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_210711_aede76\quest_development\deterministic_20261102_210711_aede76_dev_0\rollout.mp4
+Notes: .\dashboard\jobs\20261102_210711_aede76\quest_development\notes.txt
+
+resource_regression (known_failure_regression)
+Deterministic 0/1; sampled 1/1; battles 22 won, 0 fled, 2 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_210711_aede76\resource_regression\sampled_20261102_210711_aede76_known_pp_failure\rollout.mp4
+Notes: .\dashboard\jobs\20261102_210711_aede76\resource_regression\notes.txt
+
+
+SESSION 20261102_211844_66008e: complete
+Known resource failure remains; candidate not selected.
+Changes: .\dashboard\jobs\20261102_211844_66008e\notes.txt
+combat_regression (combat_resource_regression)
+Deterministic 12/12; sampled 12/12; battles 24 won, 0 fled, 0 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_211844_66008e\combat_regression\deterministic_test_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_211844_66008e\combat_regression\notes.txt
+
+resource_regression (known_failure_regression)
+Deterministic 0/1; sampled 1/1; battles 14 won, 0 fled, 0 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_211844_66008e\resource_regression\sampled_20261102_211844_66008e_known_pp_failure\rollout.mp4
+Notes: .\dashboard\jobs\20261102_211844_66008e\resource_regression\notes.txt
+
+
+SESSION 20261102_212813_02bfd0: complete
+Resource training needs further correction.
+Changes: .\dashboard\jobs\20261102_212813_02bfd0\notes.txt
+combat_regression (combat_resource_regression)
+Deterministic 10/12; sampled 10/12; battles 20 won, 4 fled, 0 lost, 4 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_212813_02bfd0\combat_regression\deterministic_test_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_212813_02bfd0\combat_regression\notes.txt
+
+
+SESSION 20261102_213610_c78973: failed
+Frozen model: cohort 2/2, 20 unique starts in each action mode.
+Changes: .\dashboard\jobs\20261102_213610_c78973\notes.txt
+
+SESSION 20261102_213949_d80e8b: complete
+Frozen model confirmation complete.
+Changes: .\dashboard\jobs\20261102_213949_d80e8b\notes.txt
+assessments/candidate_batch2 (heldout)
+Deterministic 18/20; sampled 19/20; battles 395 won, 0 fled, 52 lost, 0 healthy escapes; badges 0
+20 distinct saved starts
+Video: .\dashboard\jobs\20261102_213949_d80e8b\assessments\candidate_batch2\deterministic_20261102_205118_c127c4_confirmation_b2_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_213949_d80e8b\assessments\candidate_batch2\notes.txt
+
+combined_assessment (combined_heldout)
+Deterministic 36/40; sampled 38/40; battles 762 won, 0 fled, 80 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_205118_c127c4\assessments\candidate_batch1\deterministic_20261102_205118_c127c4_confirmation_b1_00\rollout.mp4
+Notes: .\dashboard\jobs\20261102_213949_d80e8b\combined_assessment\notes.txt
+
+stages/violet_city/violet_city_development (development)
+Deterministic 0/4; sampled 0/4; battles 115 won, 0 fled, 10 lost, 0 healthy escapes; badges 0
+
+Video: .\dashboard\jobs\20261102_213949_d80e8b\stages\violet_city\violet_city_development\deterministic_dev8_0\rollout.mp4
+Notes: .\dashboard\jobs\20261102_213949_d80e8b\stages\violet_city\violet_city_development\notes.txt
+

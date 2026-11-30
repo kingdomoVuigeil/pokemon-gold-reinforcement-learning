@@ -1,0 +1,31 @@
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 0.0001,
+  "ent_coef": 0.006,
+  "start_states": [
+    "new_bark.state",
+    "post_egg.state"
+  ],
+  "exploration_reward": 0.01,
+  "map_reward": 0.5,
+  "story_reward": 35.0,
+  "xp_reward": 0.002,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 951,
+  "return_home_reward": 10.0,
+  "battle_damage_reward": 0.01,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": "./runs/008_trial/model.zip",
+  "reason": "The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.\nInspection override: Keep the terrain-aware return guide and continue trial 008's checkpoint so new route knowledge is retained. A training episode reached the rival trainer battle but stalled after the general damage budget had already been consumed by wild encounters. Add a separate, modest capped reward for actual trainer-opponent HP reduction; leave wild-battle reward capped to discourage grinding. This is a new 20-minute trial, still requiring canonical egg-return success. See reports/inspection_007.txt.",
+  "duration_seconds": 1200,
+  "battle_damage_reward_cap": 100,
+  "xp_reward_cap": 200,
+  "return_guide_version": 2,
+  "trainer_damage_reward": 0.05,
+  "trainer_damage_reward_cap": 200
+}

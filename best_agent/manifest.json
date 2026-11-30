@@ -1,0 +1,7 @@
+{
+  "source_evaluation": ".\\runs\\013_trial\\evaluation.json",
+  "model": ".\\best_agent\\return_policy.zip",
+  "configuration": ".\\best_agent\\config.json",
+  "training_actions": 18429080,
+  "training_seconds": 21720.844999999972
+}

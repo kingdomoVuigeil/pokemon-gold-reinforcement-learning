@@ -1,0 +1,185 @@
+POKEMON GOLD TRIAL 1
+Started: 2026-11-02T03:04:40.020364+01:00
+
+Gold-only experiment. Four evaluation games start in New Bark Town with no Pokemon.
+The intro and initial walk out of the house were scripted preparation, not learned.
+Two trials use deterministic actions and two sample the policy; the baseline is random.
+Evaluation has 8192 actions/game, 24 emulator frames/action, and no hidden resets.
+Video displays every fourth action at 15 fps (24x emulated speed), without audio.
+Fast text is an ordinary game option. No health, party, badge or story RAM is changed.
+Training rewards unique exploration, new story milestones, new levels and trainer wins.
+Its reward is separate from the fixed objective used to compare candidate policies.
+Good means starter in at least 2/4 trials, a mean objective at least 15% over random,
+and no more than a 5% drop from the best previous qualifying candidate.
+This is an early-game success criterion, not beating Pokemon Gold.
+
+CHANGES AND REASON
+First 20-minute PPO trial from New Bark Town; learn from game pixels, local visit map and Gold-specific stats.
+Parent checkpoint: None
+Training budget: 20.0 minutes
+
+FULL SETTINGS
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 4,
+  "learning_rate": 0.0003,
+  "ent_coef": 0.008,
+  "start_states": [
+    "new_bark.state"
+  ],
+  "exploration_reward": 0.02,
+  "map_reward": 0.5,
+  "story_reward": 12.0,
+  "xp_reward": 0.002,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 2048,
+  "episode_steps": 32768,
+  "seed": 143,
+  "parent_model": null,
+  "reason": "First 20-minute PPO trial from New Bark Town; learn from game pixels, local visit map and Gold-specific stats.",
+  "duration_seconds": 1200
+}
+
+EVALUATION
+Starter: 2/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 0.50; mean maps: 3.00; fixed mean objective: 25.058.
+{
+  "model": ".\\runs\\001_trial\\model.zip",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 5,
+      "y": 6,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 9,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8181,
+      "objective": 2.09,
+      "shaped_return": -15.946000000001995,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 5,
+      "y": 6,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 9,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8181,
+      "objective": 2.09,
+      "shaped_return": -15.946000000001995,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 34,
+      "y": 4,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 320,
+      "unique_maps": 5,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "ROUTE_29"
+      ],
+      "deaths": 0,
+      "idle_steps": 117,
+      "objective": 48.2,
+      "shaped_return": 19.368000000001985,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 31,
+      "y": 13,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 285,
+      "unique_maps": 5,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "ROUTE_29"
+      ],
+      "deaths": 0,
+      "idle_steps": 21,
+      "objective": 47.85,
+      "shaped_return": 16.698000000001414,
+      "start_state": "new_bark.state"
+    }
+  ],
+  "mean_objective": 25.0575,
+  "starter_rate": 0.5,
+  "mean_story": 0.5,
+  "max_badges": 0,
+  "max_level": 5,
+  "mean_maps": 3.0,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\001_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 70.03100000007544,
+  "finished": "2026-11-02T03:26:04.004339+01:00"
+}
+
+DECISION
+Passed. Next: a similar-duration confirmation run.
+Video: evaluation.mp4; all frames decoded successfully.
+
+VISUAL REVIEW (03:31 Berlin): Both sampled games obtained a starter and reached Route 29; both deterministic games stalled outside the lab. No badges or levels above 5. This passes only the declared early-game criterion. Full evidence and confirmation decision: reports/inspection_001.txt.
+

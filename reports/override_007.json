@@ -1,0 +1,19 @@
+{
+  "reason": "The prior recorded evaluations show combat learning but quest regression. Continuing trial 006's checkpoint retains combat knowledge; cap its repeatable combat incentives and focus training on returning the egg. Use 50% ordinary New Bark resets and 50% post-egg resets reached by model 003 through actual play, with the full preparation video and provenance in reports/egg_curriculum. The curriculum is a declared training aid; all evaluations still begin in New Bark. Require egg return in at least two games, not merely higher levels or shaped reward. See reports/inspection_005.txt.",
+  "parent_model": "./runs/006_trial/model.zip",
+  "duration_seconds": 1200,
+  "start_states": ["new_bark.state", "post_egg.state"],
+  "return_home_reward": 10.0,
+  "story_reward": 35.0,
+  "battle_damage_reward": 0.01,
+  "battle_damage_reward_cap": 100,
+  "xp_reward": 0.002,
+  "xp_reward_cap": 200,
+  "exploration_reward": 0.01,
+  "learning_rate": 0.0001,
+  "ent_coef": 0.006,
+  "n_epochs": 6,
+  "stuck_reset_steps": 4096,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2
+}

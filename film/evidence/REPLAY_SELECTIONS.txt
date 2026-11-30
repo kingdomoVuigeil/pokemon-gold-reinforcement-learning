@@ -1,0 +1,13 @@
+REPLAY SELECTION AND VISUAL REVIEW
+
+Fire Spin: diag_wild_control versus diag_wild_candidate_v3. Control repeats rejected Run; repaired version uses Strength. Actual repaired frame at 0.73 seconds shows the enemy gone and 694 EXP awarded, with lead 28/167 HP. Last frames are a white transition and are not held as victory evidence. Saved-state diagnostic only.
+
+Pack/redraw: diag_control, diag_candidate, diag_candidate_v2. Actual party-target menu remains stuck in control. First visual-only patch also failed. Combined repair resumes combat and reaches the recorded prepared Hall objective in 753 actions. Not a canonical full-game proof.
+
+Hatch: hybrid generation 4 game 5, asset hatch. Huh? persists around 356–381 source seconds. Actual Togepi hatch message appears around 386.5 seconds; shore movement follows. The routine exhausted 1,800 buttons without casting or throwing a ball. Recorded canonical failure, not a staged gag.
+
+Hyper Beam: hybrid generation 1 game 3, asset critical. At source 1040.733333 seconds the actual command menu shows 121/200 HP. At 1041.0 seconds an intermediate damage frame shows 71/200 HP. The edit distinguishes decision opportunity from animation.
+
+Hall: hero is one repaired canonical run, hybrid generation 3 game 5. Source 942.0–944.1 seconds shows the post-Lance conversation and entry to the Hall. At 944.0 the registration dialogue is visible. The final white transition is not held as an image of the Hall. Ordered milestones and final_goal_proven are retained in hero_evaluation.json. The League sequence uses this one run; the fastest-run statistics refer separately to fastest.
+
+Visual checks: representative source frames and storyboard contact sheets reviewed. A frame review does not claim real-time human listening to the synthetic voice. Speech is also checked with automated transcription and alignment.

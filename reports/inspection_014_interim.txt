@@ -1,0 +1,7 @@
+TRIAL014 LONG-RUN INTERIM REVIEW — 2 NOVEMBER, 09:12 BERLIN
+
+Preserved the checkpoint written09:07:03, approximately30minutes into training, under runs/014_trial/checks/027min (the initial folder label is retained and clarified in its notes). The copied ZIP passed its CRC check before evaluation.
+
+Actual canonical result: both sampled games delivered the egg, at actions3196 and3908. Both deterministic games still failed to acquire starters. Result2/4 overall, zero badges, maximum level7, fixed objective49.8175. Inspected the recorded frames at4097 and8192: both sampled players reach Elm's lab; later one opens the Pokemon status screen while the other remains at Elm. The objective event flags and action timestamps confirm delivery; all MP4 frames decoded.
+
+The longer run has retained the target skill at this checkpoint. Its lower mean objective than trial013 is not a quest failure: both still deliver the egg in2/4 canonical games, and level/exploration differences affect that secondary score. The99/100 later-curriculum training successes were not used as the quality verdict. Continue the planned longer chunk until the deadline-bounded end around09:33, preserve all earlier validated checkpoints, and evaluate the final model and fresh held-out seeds before delivery. No reward or training-setting change is warranted by this successful interim check.

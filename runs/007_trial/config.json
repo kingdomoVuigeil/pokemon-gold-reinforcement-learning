@@ -1,0 +1,28 @@
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 0.0001,
+  "ent_coef": 0.006,
+  "start_states": [
+    "new_bark.state",
+    "post_egg.state"
+  ],
+  "exploration_reward": 0.01,
+  "map_reward": 0.5,
+  "story_reward": 35.0,
+  "xp_reward": 0.002,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 749,
+  "return_home_reward": 10.0,
+  "battle_damage_reward": 0.01,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": "./runs/006_trial/model.zip",
+  "reason": "The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.\nInspection override: The prior recorded evaluations show combat learning but quest regression. Continuing trial 006's checkpoint retains combat knowledge; cap its repeatable combat incentives and focus training on returning the egg. Use 50% ordinary New Bark resets and 50% post-egg resets reached by model 003 through actual play, with the full preparation video and provenance in reports/egg_curriculum. The curriculum is a declared training aid; all evaluations still begin in New Bark. Require egg return in at least two games, not merely higher levels or shaped reward. See reports/inspection_005.txt.",
+  "duration_seconds": 1200,
+  "battle_damage_reward_cap": 100,
+  "xp_reward_cap": 200
+}

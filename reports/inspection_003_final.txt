@@ -1,0 +1,33 @@
+TRIAL 003 FINAL REVIEW - 2026-11-02 04:58 BERLIN
+
+Actual training duration: 3951.219 seconds (65.85 minutes), ended at an agent-owned
+maintenance boundary after repeated post-egg and combat stagnation. The planned
+120-minute budget was not completed. New training actions: 3,629,064; cumulative
+actions: 5,851,296. Final model and all earlier models/checkpoints are preserved.
+
+Final canonical evaluation: mean objective 66.35; starter acquired in all four
+games. This is a real improvement over the earlier deterministic failure to select
+a starter. Both deterministic games now stall in their first Route 29 wild battle
+for almost 8000 actions. The final video shows full-health opponents and menu loops.
+Both sampled games acquire the Mystery Egg, but neither returns it to Elm. All
+starters remain level 5, have only their initial 135 experience, and no trainer
+or badge is gained. The MP4 contains 2049 successfully decoded frames.
+
+Decision: preserve this as the best completed base policy, then test the documented
+return-to-Elm and combat changes for 20 minutes. Since the target has advanced,
+reset the confirmation counter for this new experiment. In addition to the fixed
+objective/baseline comparison, the next phase must return the egg in at least two
+of four evaluation games before it passes. This avoids calling repeated starter
+acquisition sufficient success indefinitely. Earlier results retain their original
+criteria and labels; the stricter new target is prospective and explicit.
+
+Additional curriculum: assets/route29_battle.state was reached by the actual trial
+003 policy after 212 ordinary actions. The preparation is recorded in
+reports/battle_curriculum/preparation.mp4 with text provenance. Use it for 25% of
+training resets; the other 75% and every evaluation begin in New Bark as before.
+
+Validation: Gymnasium environment checks pass. The return guide is inactive before
+receiving the egg and after giving it to Elm. An ordinary-button scripted combat
+check from the prepared wild battle produced 14 recorded enemy damage and a real
+XP increase from 135 to 151 in 78 actions. This validates the reward signal and
+shows the battle can be won; it is not a learned-policy result.

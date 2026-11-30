@@ -1,0 +1,28 @@
+TRIAL 001 VIDEO INSPECTION - 2026-11-02 03:31 BERLIN
+
+Evidence: runs/001_trial/evaluation.mp4 and its saved frames at actions 1025,
+4097 and 8192; evaluation.json and training_result.json.
+
+The full trial trained for 1200 seconds, collecting 1,110,256 actions. The video
+and memory metrics agree: both sampled-policy games got a level-5 starter and
+reached Route 29. One is visibly in a wild Pidgey battle. No badge was earned,
+no further story milestone was reached, and no Pokemon level increased above 5.
+
+Both deterministic games failed: the player stands at the same location outside
+the lab for essentially the whole evaluation (8181 idle actions, nine unique
+tiles). A mean score of 25.0575 versus random's 13.365 does not erase this failure.
+The predefined early-game criterion passes, but this is limited progress from
+sampling the learned action distribution, not reliable deterministic gameplay.
+
+Decision: allow the requested similar-duration confirmation (trial 002), already
+running from trial 001's checkpoint with identical training settings. Its current
+training episodes routinely acquire a starter, which warrants finishing this
+confirmation before changing settings. These are training observations, not a
+replacement for the fresh recorded evaluation. At the next review, explicitly
+check whether deterministic behavior still stalls and whether any battle wins,
+levels, new towns or additional story milestones appear. If these plateau,
+consider targeted battle/navigation curriculum or reward adjustments rather than
+describing repeated starter acquisition as broad game-playing success.
+
+No active-worker settings changed during this inspection. The current project's
+models, videos and notes remain entirely within PokemonGoldExperiments.

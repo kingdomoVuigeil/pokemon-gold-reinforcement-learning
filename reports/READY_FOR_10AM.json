@@ -1,0 +1,26 @@
+{
+  "best_evaluation": ".\\runs\\013_trial\\evaluation.json",
+  "best_video": ".\\runs\\013_trial\\evaluation.mp4",
+  "returns": 2,
+  "sampled_returns": 2,
+  "deterministic_returns": 0,
+  "total_training_actions": 18429080,
+  "training_hours": 6.0335680555555475,
+  "html": ".\\reports\\FINAL_RESULTS.html",
+  "text": ".\\reports\\FINAL_RESULTS.txt",
+  "heldout_returns": 1,
+  "heldout_video": ".\\reports\\heldout_validation\\evaluation.mp4",
+  "heldout_seeds": [
+    2400,
+    2401,
+    2402,
+    2403
+  ],
+  "selected_successful_video": ".\\best_agent\\selected_successful_game.mp4",
+  "ready_at": "2026-11-02T09:56:11.677570+01:00",
+  "training_finished": true,
+  "heldout_visually_reviewed": true,
+  "selected_video_visually_reviewed": true,
+  "links_verified": true,
+  "delivery_pending_until": "2026-11-02T10:00:00+01:00"
+}

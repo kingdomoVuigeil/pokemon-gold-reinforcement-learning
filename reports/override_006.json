@@ -1,0 +1,5 @@
+{
+  "reason": "Trial 004 learned wild combat but lost navigation quality. Trial 005 tests a more conservative update from base model 003. For this next attempt, continue trial 005's resulting checkpoint so new combat knowledge is retained instead of repeatedly rolling back to the pre-combat model. Preserve all prior models and use the unchanged canonical evaluation and return-to-Elm requirement. See reports/inspection_004.txt.",
+  "parent_model": "./runs/005_trial/model.zip",
+  "duration_seconds": 1200
+}

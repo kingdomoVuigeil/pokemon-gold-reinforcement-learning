@@ -1,0 +1,8 @@
+{
+  "reason": "Trial 006 combined some combat and egg acquisition but still failed the return target. The current post-egg curriculum continues. For the next attempt, retain model 007 and replace coordinate-only return guidance with static walkable-path distances from the matching Gold map/collision data. This guides around walls and ledges and explicitly approaches the rival trigger at Cherrygrove (33,6/7) before the east exit. It supplies reward only, never chooses buttons or edits game memory. Keep capped combat incentives and the unchanged canonical evaluation/egg-return target. See reports/inspection_006.txt.",
+  "parent_model": "./runs/007_trial/model.zip",
+  "duration_seconds": 1200,
+  "return_guide_version": 2,
+  "learning_rate": 0.0001,
+  "ent_coef": 0.006
+}

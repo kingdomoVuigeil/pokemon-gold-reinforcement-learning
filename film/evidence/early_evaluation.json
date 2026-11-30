@@ -1,0 +1,133 @@
+{
+  "model": ".\\runs\\001_trial\\model.zip",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 5,
+      "y": 6,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 9,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8181,
+      "objective": 2.09,
+      "shaped_return": -15.946000000001995,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 5,
+      "y": 6,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 9,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8181,
+      "objective": 2.09,
+      "shaped_return": -15.946000000001995,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 34,
+      "y": 4,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 320,
+      "unique_maps": 5,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "ROUTE_29"
+      ],
+      "deaths": 0,
+      "idle_steps": 117,
+      "objective": 48.2,
+      "shaped_return": 19.368000000001985,
+      "start_state": "new_bark.state"
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 31,
+      "y": 13,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 285,
+      "unique_maps": 5,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "ROUTE_29"
+      ],
+      "deaths": 0,
+      "idle_steps": 21,
+      "objective": 47.85,
+      "shaped_return": 16.698000000001414,
+      "start_state": "new_bark.state"
+    }
+  ],
+  "mean_objective": 25.0575,
+  "starter_rate": 0.5,
+  "mean_story": 0.5,
+  "max_badges": 0,
+  "max_level": 5,
+  "mean_maps": 3.0,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\001_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 70.03100000007544,
+  "finished": "2026-11-02T03:26:04.004339+01:00"
+}

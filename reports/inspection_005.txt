@@ -1,0 +1,26 @@
+TRIAL 005 REVIEW AND NEXT CURRICULUM DECISION - 2026-11-02 05:54 BERLIN
+
+The full 20-minute trial added 1,003,184 actions. Its MP4 confirms that both
+deterministic games now select a starter but then press left almost continuously
+while Elm's aide is speaking. The sampled games win some wild battles and reach
+levels 7 and 8, but neither reaches the egg within the evaluation horizon. Mean
+objective 50.2525, below base model 003's 66.35; no egg return and no badges.
+The configured target failed. All 2049 video frames decoded successfully.
+
+Trial 006 continues model 005 instead of rolling back again. Its training telemetry
+already shows levels up to 21 but still no egg return. That telemetry is not a
+validated result, but it identifies a reward imbalance: repeated damage/XP can
+earn hundreds of shaped reward while returning the egg is a one-time event.
+Further increasing combat reward would encourage grinding rather than the quest.
+
+Next decision: retain the newly trained combat policy, reduce and cap damage/XP
+reward per episode, increase story and return guidance, and replace the isolated
+wild-battle resets with a post-egg return-task curriculum. Half the training resets
+will still start in New Bark. The post-egg state must be captured through actual
+policy play, with its preparation video and text provenance, before use. Canonical
+evaluation remains entirely from New Bark, and its objective is unchanged.
+
+This is an explicit training aid aimed at the current quest bottleneck. It must
+not be reported as the agent learning the skipped early portion in that episode.
+The next trial remains a 20-minute test and must pass the same egg-return target;
+combat levels or a higher shaped reward alone cannot count as success.

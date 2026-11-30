@@ -1,0 +1,83 @@
+POKEMON GOLD - NEW SEVEN-HOUR REVIEW WINDOW
+Explicit user request: Okay continue for 7 hours with the system where you check once an hour
+Window ID:20261105_093428_seven_hours
+Start:2026-11-05T09:34:28Z =10:34:28Berlin5Nov2026.
+Fixed end:2026-11-05T16:34:28Z =17:34:28Berlin5Nov2026.
+Seven scheduled reviews:2026-11-05T10:34:28Z, 2026-11-05T11:34:28Z, 2026-11-05T12:34:28Z, 2026-11-05T13:34:28Z, 2026-11-05T14:34:28Z, 2026-11-05T15:34:28Z, 2026-11-05T16:34:28Z
+This is a new explicit authorization. The previous ten-hour window is complete and archived at:.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\previous_window
+Read this brief, hourly_review_window.json,control.json,ACTIVE_SEARCH.json,the shared log,current session/worker states and new completed evaluation.json/notes.txt first. Use active control session; do not hard-code old sessions. Dashboard:http://127.0.0.1:8791/policy-search.
+
+GOAL AND KNOWN BLOCKERS
+Goal: actual canonical Elite Four+Lance+Hall, speed in emulator frames. Prior final two paired seeds:8/8candidateeightbadges,5/8actualWaterfall,4/8orderedEliteFour,0/8Lance/Hall. Baseline0/2badges. Five interrupted third games are partial, not completed games.
+Next evidence-backed work: (1) Goldenrod TM41 purchase at mandatory visit, actual Blackthorn Cut deletion and ThunderPunch teaching toTyphlosion, then measured Lance A/B; (2) exact-deficit bounded retry-aware Indigo supplies, preserve current3loss cap; (3) reliable actualWaterfallcarrier/learning gate and capture diagnosis. Read previous final NEXT_BATTLE_DECISION and audits. Do not treat hypotheses as fixes before actual replay and fresh confirmation.
+
+WORK RULES
+Gold only:.. Do not touch siblingPokemonRedExperiments. Keep5localpolicyfamilies,5completedgamespergeneration and shared locked findings; successor retains proven behavior. Preserve baseline parameters/checkpoints/canonical start and all old source snapshots/states/MP4/notes. Frozen neural weights plus labelled scripted controllers are not neural retraining. Report actual neural training separately if introduced.
+Every evaluation, including failures/no-change, must retain actualMP4 and plaintext explanation of changes,rationale,outcome. Inspect decodedMP4frames and strict game milestones, not reward or finished budgets. Prepared-save diagnostics are distinct from uninterrupted canonical starts. Strict orderedLeague/Lance/Hall proof remains unchanged.
+Only oneGoldexperimentlock owner. Do not launch duplicate supervisors/overlapping diagnostics/trainers. Gracefully drain fleet before changing frozen runtime; newsource-frozen sessions inherit prior evidence. Other coding agents may support isolated files; main owns the sole diagnostic emulator until root releases. Respect resourceguards/plateau/losslimits; diagnose pauses before restart. Avoid thousands of identical failures and blindbudgetincreases.
+At each due review: compare fivefamilies, identify bottleneck, implement+test justified adjustments, re-evaluate, write timestamped report under .\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews, append through policy_lab.common.append_event and record scheduledslot/status/outcome inwindowJSON. Deduplicate slots; onlycompletedreviews count. Preserve interrupted work and resume it safely.
+
+DEADLINE
+Fixed end16:34:28UTC, noextension. Stop launching newlongtasks nearend. Onseventhreview OR first invocation at/afterdeadline, evaluate, gracefullypauseworkers preservingcurrentstates/MP4/notes, compile bestverifiedvideo+changelogs+honestmilestones, markwindowinactive anddisable THIS newheartbeat withautomation_update. Never automatically renew or reviveobsoleteNovember2/oldtenhourautomations. A lateinvocation finalizes safely.
+
+OPERATIONS
+Python:.venv/Scripts/python.exe. frompolicy_lab.controlimportsnapshot,stop,start. Inspectprocesses+lock first. start({'new_session':True})freezescurrentnewwindowdeadline; neverresumeexpiredoldsession. Window guard enforcesdeadline locally evenifheartbeatlate. Sourcebefore:.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\source_before.
+Sharedjournal:.\campaigns\20261104_policy_search\SHARED_LOG.txt
+Currentstartupnotes:.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\STARTUP_NOTES.txt
+
+CURRENT WINDOW TOOLS
+Use python -m work.seven_hour_tools status for a compact snapshot. Initial root-owned startup uses tests, smoke, and launch after the sole diagnostic owner releases. The old work.finalize_review08, finalize_review09, finalize_policy_window and final_media scripts target the previous ten-hour window; do not use their hard-coded paths/deadlines/counters to finalize this seven-hour window. New reports belong in this window folder. At the seventh review disable only pok-mon-gold-hourly-policy-review-7-hours. The previous ten-hour automation stays paused.
+
+
+STARTUP VALIDATED; FLEET RUNNING
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\STARTUP_RESULTS.txt
+First fresh paired seed: four candidates have8badges, actualWaterfall, orderedEliteFour4; noLance/Hall. Baseline0. ThunderPunch candidate is intentionally disabled/unproven. Carrier and refill changes are the active comparison. Second games running. Read actual video audit and all available new data at review1. Startup is not a completed scheduled hourly review. Fixed16:34:28UTC deadline.
+
+SEVEN-HOUR REVIEW1 COMPLETE
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews\20261105_103428_review01\RESULTS.txt
+Current session:.\campaigns\20261104_policy_search\sessions\20261105_115809_d95c1c
+First two fresh seeds4110402/4110403 replay prior Clair failures. Read exact fresh counts/counterexamples. Clair readiness allguided; battle-only exploratory healing/five-stock; other guided controls four/nohealing. ThunderPunch off; PP option unpromoted. Next review11:34:28UTC, end16:34:28UTC unchanged. Do not erase old states or blindly raise retry caps.
+
+NEXT-REVIEW EVIDENCE NOTES (not implemented)
+Read FRESH_AUDIT and battle_run02_two_heals.png before changing supplies. One actual battle-cohort fresh game used two Hyper Potions per Lance attempt across two attempts and still lost, so stocked healing is now tested but not a Lance solution. Actual frames show PAR during Dragonite exchanges. The same run reached Lance at level59 with Flame Wheel, learned Flamethrower at level60 during the fight; matching vendor/pokegold/data/pokemon/evos_attacks.asm:2142 confirms level60. Consider measured status/PP/level-readiness alternatives; no automatic grinding or new cure policy was adopted. All remain hypotheses requiring short earned-state comparisons and fresh proof. For Clair, COUNTEREXAMPLE_NOTES shows a real first boosted Kingdra loss without PAR and only one of two allowed cures used; do not solve it by blindly raising cure/loss caps.
+Final heartbeat handling: after the fixed window ends, archive its automation configuration and use automation_update mode=delete for pok-mon-gold-hourly-policy-review-7-hours per current heartbeat instructions, recording the result. Do not remove or revive unrelated historical automations.
+
+
+SEVEN-HOUR REVIEW2 COMPLETE - CANONICAL HALL PROVEN
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews\20261105_113428_review02\RESULTS.txt
+Current session:.\campaigns\20261104_policy_search\sessions\20261105_130000_647f58
+Paired first two seeds: hybrid2/2Hall, exploration1/2Hall, battle0/2, temperature0/2, baseline0/2; allguided8badges/Waterfall/E4. Bestauditedpaired59230actions/1421520frames. Normal losses/retries included, no save-state restart. Leave successful frozen fleet progressing; confirm more seeds and optimize full-goal frames, not partial rewards. Next12:34:28UTC; final16:34:28UTC unchanged. Read latest complete logs and keep all success behavior before any future source change.
+
+
+SEVEN-HOUR REVIEW3 COMPLETE - FULL FIVE-GAME HYBRID5/5, FASTER HALL
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews\20261105_123428_review03\RESULTS.txt
+Same session/source preserved. Generation1fivepairedgames: baseline0/5,temperature0/5,exploration2/5,battle2/5,hybrid5/5Hall. Latergeneration frozen32gamecutoff hybrid2/3,battle1/2; no universal reliability. Newbest56087actions/1346088frames5.31percentfaster, actualorderedHallproof and6earlierlosses/0Leagueresets. Drive:https://drive.google.com/file/d/1F-uDAO35X2VU7AnpheHFc2cEladPN-P8/view?usp=drivesdk
+Read actual32-game audit before including latercompletedresults. No runtime/emulator/trainerchange. Documented KarenCurse/accuracy and initialIndigoReviveshortfall remain unmodified hypotheses; plateauignores speedandmaypause, inspectbeforeanyrestart. Next13:34:28UTC; end16:34:28UTC unchanged. Do not stop merelybecauseHallwon orrestartanewwindow.
+
+
+SEVEN-HOUR REVIEW4 COMPLETE - TWO ACTUAL STALLS REPAIRED AND FRESH HALL CONFIRMED
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews\20261105_133428_review04\RESULTS.txt
+NEW active session:.\campaigns\20261104_policy_search\sessions\20261105_150318_85f04e
+Old fixed67/22Hall audit kept separate from late4closed/5partials and new fresh confirmation. ExactLanceend2048stuck; graphic-only2048failed; graphic+commandredraw fix753preparedHall, fullpreLance1140preparedHall. WildRUN trap actualWrapCount4; old2048stuck,newguard40actionwin. New canonical hybrid seed4110413:61985actions/1487640frames,2actualPARcures+1Hyper,7losses/1Leagueretry,strict orderedHall. Winning5/5parent retained; numericparams differ, noexact whole-gameA/B or reliabilityclaim. Oldbest56087/1346088stillfastest. No neuraltraining, baseline/routes/caps unchanged. Full578checks577pass+1optinskip; separate canonical smoke pass and27finalfocusedpass.
+Read FRESH_REPAIR_CONFIRMATION andPREPARED_REPAIR_AUDIT. Keep repaired source for full five games; do not blindly raise Clair/supply loss limits. InitialIndigo basket shortfall remains one old case, not fixed now. Current deadline16:34:28UTC, next14:34:28UTC unchanged. No overlapping emulators. Watch plateau explicitly, do not reset window. Repaired video:https://drive.google.com/file/d/1rovR2Dh0MwikLCZv177dl9DZ1oz3UfqQ/view?usp=drivesdk
+
+
+SEVEN-HOUR REVIEW5 COMPLETE - REPAIRED HYBRID4/5, SOURCE PRESERVED
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews\20261105_143428_review05\RESULTS.txt
+Active session remains:.\campaigns\20261104_policy_search\sessions\20261105_150318_85f04e
+Complete first generation, shared seeds4110413-4110417: hybrid4/5Hall, exploration2/5,battle1/5,temperature0/5,baseline0/5. All20guided eightbadges/actualWaterfall;19earnedE4. Initial21-game audit and supplemental4-game closure overlap, so do not add21+25. Prepared rescues excluded. Source unchanged; no emulator diagnostic, trainer or fleet restart. Current source best audited in this first-generation sample58944actions/1414656frames; earlier campaign56087/1346088 remains faster. Later-generation live results require their own next-review cutoff.
+Actual hybrid failure: two Bruno losses then Lance critical HyperBeam from ready121/200HP;71HP was damage animation, not a missed halfHP command. TwoPARcures used; no new menu/trapped-flee loop. Read FIRST_GENERATION_AUDIT, FAILURE_REVIEW and RELIABILITY_REVIEW. No blanket PP/cap/stock increase adopted. Keep successful source for further five-game comparisons. Next15:34:28UTC, end16:34:28UTC unchanged; inspect plateau explicitly if reached, never reset the time window. Video:https://drive.google.com/file/d/1CN2oZuhJOFcFxk3F9frnuE3V7JeHvQzI/view?usp=drivesdk
+
+
+SEVEN-HOUR REVIEW6 COMPLETE - HYBRID FULL BATCHES4/5,4/5,5/5; FINAL WINDOW CONTINUES
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews\20261105_153428_review06\RESULTS.txt
+Same active session:.\campaigns\20261104_policy_search\sessions\20261105_150318_85f04e
+Fixed15:37:28UTC sample66closed/22Hall,41new/15newHall. Prior25 are included, not added. Hybrid first3completegenerations13/15Hall; fourthfirst0/1 is separate. Current repaired-source best56443actions/1354632frames (12earlierlosses,0League retries),356actions slower than preservedcampaign56087/1346088. Actual fivebosses+Hall video,210decodedframes/1893newcheckpointsets checked;0prooferrors. New5/5parent correctly selected by successor. No source edit, training or diagnostic emulator thisreview.
+Failures are bounded PP/HP/loss stops, one finite FullHeal refill shortfall and one four-badge Surf capture failure (10balls,no catch). A self-recovering Egg-hatch supplier delay about400actions merits a later targeted fix, not a silent last-hour source change. Read FAILURE_REVIEW and RELIABILITY_REVIEW. Do not blindly raise caps or waive readiness.
+FINAL REVIEW7 AT16:34:28UTC /17:34:28Berlin OR FIRST LATE INVOCATION: do not launch experiments/new sessions. Drain/preserve currentworkers, endstates,MP4s,notes; audit new completed games and distinguish deadlinepartials. Compile fastest verified campaign plus strongest repaired batch and honest failures. Mark windowinactive; archive automation config and disable/delete only thissevenhourheartbeat with automation_update as instructed. No extension, no oldschedule revival. Local frozen deadline guard remains active. Video:https://drive.google.com/file/d/1YEwRxVUka061PbhLL8NWI5ZiITyXBJG7/view?usp=drivesdk
+
+
+SEVEN-HOUR WINDOW COMPLETE - FINAL REVIEW7
+.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\FINAL_RESULTS.txt
+Window inactive; all7reviews complete. Deadline16:34:28UTC stopped allworkers; no new experiment was started. Automation configuration archived and only thissevenhourheartbeat deleted through tool; no older schedule revived. Whole-window4sources:228completed,56Hall,19partials. Repairedsource107completed33Hall,4deadlinepartials;hybrid18/25 withfullbatches4/5,4/5,5/5,3/5,2/5. Only22distincthybridresetdelays; two duplicate failure histories, not25independenttrajectories. Fastestcampaign56087actions/1346088frames; repaired56443/1354632. ActualfullorderedHallproof and all videos/notes/checkpoints retained. No neural training; scriptedcontrollers over frozenweights.
+Highest-priority future candidate is Egg-hatch/Surf dialogue ownership; also capture,HP/PP andheld-out unique start tests. None started afterdeadline. Preserve final states and best5/5parent. Further work requires a separate user request; never resume thisexpired window or automatically schedule another night.

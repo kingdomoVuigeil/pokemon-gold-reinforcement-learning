@@ -1,0 +1,267 @@
+POKEMON GOLD TRIAL 9
+Started: 2026-11-02T06:46:42.677740+01:00
+
+Gold-only experiment. Four evaluation games start in New Bark Town with no Pokemon.
+The intro and initial walk out of the house were scripted preparation, not learned.
+Two trials use deterministic actions and two sample the policy; the baseline is random.
+Evaluation has 8192 actions/game, 24 emulator frames/action, and no hidden resets.
+Video displays every fourth action at 15 fps (24x emulated speed), without audio.
+Fast text is an ordinary game option. No health, party, badge or story RAM is changed.
+Training rewards unique exploration, new story milestones, new levels and trainer wins.
+Its reward is separate from the fixed objective used to compare candidate policies.
+Good means starter in at least 2/4 trials, a mean objective at least 15% over random,
+and no more than a 5% drop from the best previous qualifying candidate.
+This is an early-game success criterion, not beating Pokemon Gold.
+
+CHANGES AND REASON
+The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.
+Inspection override: Keep the terrain-aware return guide and continue trial 008's checkpoint so new route knowledge is retained. A training episode reached the rival trainer battle but stalled after the general damage budget had already been consumed by wild encounters. Add a separate, modest capped reward for actual trainer-opponent HP reduction; leave wild-battle reward capped to discourage grinding. This is a new 20-minute trial, still requiring canonical egg-return success. See reports/inspection_007.txt.
+Parent checkpoint: ./runs/008_trial/model.zip
+Training budget: 20.0 minutes
+
+FULL SETTINGS
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 0.0001,
+  "ent_coef": 0.006,
+  "start_states": [
+    "new_bark.state",
+    "post_egg.state"
+  ],
+  "exploration_reward": 0.01,
+  "map_reward": 0.5,
+  "story_reward": 35.0,
+  "xp_reward": 0.002,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 951,
+  "return_home_reward": 10.0,
+  "battle_damage_reward": 0.01,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": "./runs/008_trial/model.zip",
+  "reason": "The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.\nInspection override: Keep the terrain-aware return guide and continue trial 008's checkpoint so new route knowledge is retained. A training episode reached the rival trainer battle but stalled after the general damage budget had already been consumed by wild encounters. Add a separate, modest capped reward for actual trainer-opponent HP reduction; leave wild-battle reward capped to discourage grinding. This is a new 20-minute trial, still requiring canonical egg-return success. See reports/inspection_007.txt.",
+  "duration_seconds": 1200,
+  "battle_damage_reward_cap": 100,
+  "xp_reward_cap": 200,
+  "return_guide_version": 2,
+  "trainer_damage_reward": 0.05,
+  "trainer_damage_reward_cap": 200
+}
+
+EVALUATION
+Starter: 2/4 games; maximum level: 7; maximum badges: 0; mean story milestones: 1.00; mean maps: 5.00; fixed mean objective: 44.095.
+{
+  "model": ".\\runs\\009_trial\\model.zip",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 7,
+      "y": 4,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 0,
+      "trainer_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 9,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8177,
+      "objective": 2.09,
+      "shaped_return": -15.938000000001992,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 0,
+        "left": 8,
+        "right": 0,
+        "up": 8182,
+        "a": 1,
+        "b": 1,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 7,
+      "y": 4,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 0,
+      "trainer_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 9,
+      "unique_maps": 1,
+      "visited_maps": [
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8178,
+      "objective": 2.09,
+      "shaped_return": -15.940000000001993,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 0,
+        "left": 8,
+        "right": 0,
+        "up": 8182,
+        "a": 1,
+        "b": 1,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "MR_POKEMONS_HOUSE",
+      "x": 2,
+      "y": 5,
+      "starter": true,
+      "party": 1,
+      "max_level": 7,
+      "level_sum": 7,
+      "experience_gain": 243,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 1,
+      "enemy_damage_total": 125,
+      "trainer_damage_total": 0,
+      "return_progress_max": 2.8461538461538463,
+      "badges": 0,
+      "story_count": 2,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM",
+        "EVENT_GOT_MYSTERY_EGG_FROM_MR_POKEMON"
+      ],
+      "unique_tiles": 698,
+      "unique_maps": 9,
+      "visited_maps": [
+        "CHERRYGROVE_CITY",
+        "CHERRYGROVE_GYM_SPEECH_HOUSE",
+        "CHERRYGROVE_POKECENTER_1F",
+        "ELMS_LAB",
+        "MR_POKEMONS_HOUSE",
+        "NEW_BARK_TOWN",
+        "POKECENTER_2F",
+        "ROUTE_29",
+        "ROUTE_30"
+      ],
+      "deaths": 0,
+      "idle_steps": 529,
+      "objective": 85.98,
+      "shaped_return": 41.417999999995516,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 861,
+        "left": 1269,
+        "right": 1136,
+        "up": 1434,
+        "a": 987,
+        "b": 1583,
+        "start": 922
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_30",
+      "x": 12,
+      "y": 14,
+      "starter": true,
+      "party": 1,
+      "max_level": 7,
+      "level_sum": 7,
+      "experience_gain": 255,
+      "trainers_defeated": 0,
+      "battle_mode": 1,
+      "cherrygrove_scene": 1,
+      "enemy_damage_total": 137,
+      "trainer_damage_total": 0,
+      "return_progress_max": 2.8461538461538463,
+      "badges": 0,
+      "story_count": 2,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM",
+        "EVENT_GOT_MYSTERY_EGG_FROM_MR_POKEMON"
+      ],
+      "unique_tiles": 722,
+      "unique_maps": 9,
+      "visited_maps": [
+        "CHERRYGROVE_CITY",
+        "CHERRYGROVE_EVOLUTION_SPEECH_HOUSE",
+        "CHERRYGROVE_GYM_SPEECH_HOUSE",
+        "ELMS_LAB",
+        "GUIDE_GENTS_HOUSE",
+        "MR_POKEMONS_HOUSE",
+        "NEW_BARK_TOWN",
+        "ROUTE_29",
+        "ROUTE_30"
+      ],
+      "deaths": 0,
+      "idle_steps": 97,
+      "objective": 86.22,
+      "shaped_return": 41.18199999999514,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 857,
+        "left": 1285,
+        "right": 973,
+        "up": 1371,
+        "a": 977,
+        "b": 1676,
+        "start": 1053
+      }
+    }
+  ],
+  "mean_objective": 44.095,
+  "starter_rate": 0.5,
+  "mean_story": 1.0,
+  "max_badges": 0,
+  "max_level": 7,
+  "mean_maps": 5.0,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\009_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 72.78200000000652,
+  "finished": "2026-11-02T07:08:09.093869+01:00"
+}
+
+DECISION
+Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: evaluation.mp4; all frames decoded successfully.

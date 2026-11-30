@@ -1,0 +1,253 @@
+POKEMON GOLD TRIAL 4
+Started: 2026-11-02T04:59:39.171680+01:00
+
+Gold-only experiment. Four evaluation games start in New Bark Town with no Pokemon.
+The intro and initial walk out of the house were scripted preparation, not learned.
+Two trials use deterministic actions and two sample the policy; the baseline is random.
+Evaluation has 8192 actions/game, 24 emulator frames/action, and no hidden resets.
+Video displays every fourth action at 15 fps (24x emulated speed), without audio.
+Fast text is an ordinary game option. No health, party, badge or story RAM is changed.
+Training rewards unique exploration, new story milestones, new levels and trainer wins.
+Its reward is separate from the fixed objective used to compare candidate policies.
+Good means starter in at least 2/4 trials, a mean objective at least 15% over random,
+and no more than a 5% drop from the best previous qualifying candidate.
+This is an early-game success criterion, not beating Pokemon Gold.
+
+CHANGES AND REASON
+20-minute PPO trial from New Bark Town; learn from game pixels, local visit map and Gold-specific stats.
+Inspection override: The long run learned starter acquisition in all four evaluation games and the Mystery Egg in the sampled games, but deterministic games now stall in battles and no game returns the egg. Add a story-gated, non-repeatable return-to-Elm guide, reward real enemy HP reduction, increase XP emphasis, and use 25% policy-reached wild-battle resets for combat practice. Retain 75% canonical town training resets and 100% canonical evaluation resets. Require returning the egg in at least two evaluation games before calling this new phase successful. See reports/intervention_003.txt and reports/battle_curriculum/notes.txt.
+Parent checkpoint: ./runs/003_trial/model.zip
+Training budget: 20.0 minutes
+
+FULL SETTINGS
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 0.00015,
+  "ent_coef": 0.006,
+  "start_states": [
+    "new_bark.state",
+    "new_bark.state",
+    "new_bark.state",
+    "route29_battle.state"
+  ],
+  "exploration_reward": 0.015,
+  "map_reward": 0.5,
+  "story_reward": 12.0,
+  "xp_reward": 0.01,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 446,
+  "return_home_reward": 5.0,
+  "battle_damage_reward": 0.05,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": "./runs/003_trial/model.zip",
+  "reason": "20-minute PPO trial from New Bark Town; learn from game pixels, local visit map and Gold-specific stats.\nInspection override: The long run learned starter acquisition in all four evaluation games and the Mystery Egg in the sampled games, but deterministic games now stall in battles and no game returns the egg. Add a story-gated, non-repeatable return-to-Elm guide, reward real enemy HP reduction, increase XP emphasis, and use 25% policy-reached wild-battle resets for combat practice. Retain 75% canonical town training resets and 100% canonical evaluation resets. Require returning the egg in at least two evaluation games before calling this new phase successful. See reports/intervention_003.txt and reports/battle_curriculum/notes.txt.",
+  "duration_seconds": 1200
+}
+
+EVALUATION
+Starter: 2/4 games; maximum level: 12; maximum badges: 0; mean story milestones: 0.50; mean maps: 4.00; fixed mean objective: 35.745.
+{
+  "model": ".\\runs\\004_trial\\model.zip",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 6,
+      "y": 4,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 21,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8108,
+      "objective": 4.21,
+      "shaped_return": -15.060000000001699,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 28,
+        "left": 9,
+        "right": 7,
+        "up": 9,
+        "a": 8135,
+        "b": 4,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 6,
+      "y": 4,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 21,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8108,
+      "objective": 4.21,
+      "shaped_return": -15.060000000001699,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 28,
+        "left": 9,
+        "right": 7,
+        "up": 9,
+        "a": 8135,
+        "b": 4,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 46,
+      "y": 14,
+      "starter": true,
+      "party": 1,
+      "max_level": 9,
+      "level_sum": 9,
+      "experience_gain": 484,
+      "trainers_defeated": 0,
+      "battle_mode": 1,
+      "enemy_damage_total": 246,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 354,
+      "unique_maps": 6,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "PLAYERS_HOUSE_2F",
+        "ROUTE_29"
+      ],
+      "deaths": 2,
+      "idle_steps": 35,
+      "objective": 62.54,
+      "shaped_return": 13.879999999997935,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 605,
+        "left": 5496,
+        "right": 327,
+        "up": 556,
+        "a": 591,
+        "b": 445,
+        "start": 172
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 45,
+      "y": 15,
+      "starter": true,
+      "party": 1,
+      "max_level": 12,
+      "level_sum": 12,
+      "experience_gain": 1192,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 810,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 402,
+      "unique_maps": 6,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "PLAYERS_HOUSE_2F",
+        "ROUTE_29",
+        "ROUTE_29_ROUTE_46_GATE"
+      ],
+      "deaths": 6,
+      "idle_steps": 138,
+      "objective": 72.02,
+      "shaped_return": 17.42400000000065,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 1388,
+        "left": 1489,
+        "right": 681,
+        "up": 1200,
+        "a": 2590,
+        "b": 520,
+        "start": 324
+      }
+    }
+  ],
+  "mean_objective": 35.745,
+  "starter_rate": 0.5,
+  "mean_story": 0.5,
+  "max_badges": 0,
+  "max_level": 12,
+  "mean_maps": 4.0,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\004_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 72.73399999993853,
+  "finished": "2026-11-02T05:21:05.988310+01:00"
+}
+
+DECISION
+Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: evaluation.mp4; all frames decoded successfully.
+
+VISUAL REVIEW (05:34 Berlin): Sampled games now win wild battles and reach levels 9 and 12, but navigation and deterministic starter acquisition regressed. Overall score 35.745; no egg return, no badges. Trial 005 tests lower learning rate/more exploration, and the following trial will continue its checkpoint to retain newly learned combat. See reports/inspection_004.txt.
+

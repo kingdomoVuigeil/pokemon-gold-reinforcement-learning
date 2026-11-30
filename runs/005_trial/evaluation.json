@@ -1,0 +1,199 @@
+{
+  "model": ".\\runs\\005_trial\\model.zip",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 4,
+      "y": 8,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "experience_gain": 135,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 28,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8021,
+      "objective": 39.28,
+      "shaped_return": 0.023999999998050248,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 29,
+        "left": 8031,
+        "right": 15,
+        "up": 15,
+        "a": 53,
+        "b": 47,
+        "start": 2
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 4,
+      "y": 8,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "experience_gain": 135,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 28,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 7941,
+      "objective": 39.28,
+      "shaped_return": 0.1839999999980504,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 29,
+        "left": 7952,
+        "right": 15,
+        "up": 18,
+        "a": 52,
+        "b": 48,
+        "start": 78
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "PLAYERS_NEIGHBORS_HOUSE",
+      "x": 1,
+      "y": 3,
+      "starter": true,
+      "party": 1,
+      "max_level": 7,
+      "level_sum": 7,
+      "experience_gain": 284,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 127,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 440,
+      "unique_maps": 7,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "PLAYERS_HOUSE_2F",
+        "PLAYERS_NEIGHBORS_HOUSE",
+        "ROUTE_29"
+      ],
+      "deaths": 4,
+      "idle_steps": 82,
+      "objective": 59.4,
+      "shaped_return": 13.078000000001644,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 1105,
+        "left": 1862,
+        "right": 680,
+        "up": 1111,
+        "a": 1160,
+        "b": 1115,
+        "start": 1159
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "NEW_BARK_TOWN",
+      "x": 3,
+      "y": 12,
+      "starter": true,
+      "party": 1,
+      "max_level": 8,
+      "level_sum": 8,
+      "experience_gain": 393,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 266,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 505,
+      "unique_maps": 7,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "PLAYERS_HOUSE_2F",
+        "ROUTE_29",
+        "ROUTE_29_ROUTE_46_GATE"
+      ],
+      "deaths": 6,
+      "idle_steps": 0,
+      "objective": 63.05,
+      "shaped_return": 13.498000000000806,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 1147,
+        "left": 2006,
+        "right": 803,
+        "up": 1138,
+        "a": 1370,
+        "b": 919,
+        "start": 809
+      }
+    }
+  ],
+  "mean_objective": 50.2525,
+  "starter_rate": 1.0,
+  "mean_story": 1.0,
+  "max_badges": 0,
+  "max_level": 8,
+  "mean_maps": 4.5,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\005_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 69.14100000006147,
+  "finished": "2026-11-02T05:42:29.346767+01:00"
+}

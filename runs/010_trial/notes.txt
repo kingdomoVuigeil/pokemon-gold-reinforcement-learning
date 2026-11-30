@@ -1,0 +1,287 @@
+POKEMON GOLD TRIAL 10
+Started: 2026-11-02T07:08:09.540544+01:00
+
+Gold-only experiment. Four evaluation games start in New Bark Town with no Pokemon.
+The intro and initial walk out of the house were scripted preparation, not learned.
+Two trials use deterministic actions and two sample the policy; the baseline is random.
+Evaluation has 8192 actions/game, 24 emulator frames/action, and no hidden resets.
+Video displays every fourth action at 15 fps (24x emulated speed), without audio.
+Fast text is an ordinary game option. No health, party, badge or story RAM is changed.
+Training rewards unique exploration, new story milestones, new levels and trainer wins.
+Its reward is separate from the fixed objective used to compare candidate policies.
+Good means starter in at least 2/4 trials, a mean objective at least 15% over random,
+and no more than a 5% drop from the best previous qualifying candidate.
+This is an early-game success criterion, not beating Pokemon Gold.
+
+CHANGES AND REASON
+The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.
+Inspection override: Repeated PPO trials obtain the egg but fail the return quest. Warm-start the actor from 766 explicitly scripted ordinary-button examples that return the egg from the policy-reached post-egg state. Features and critic stay fixed during imitation; use a KL penalty on 1911 early-game observations to preserve parent behavior. Then continue PPO for the remaining 20-minute budget at lr 0.00008. The teacher is TRAINING DATA, not a learned result; see reports/return_demonstration/teacher.mp4 and notes.txt, and reports/imitation_anchors. Preserve warm_start.zip and evaluate the final neural policy unassisted from canonical New Bark. Imitation applies only to 010, not automatically every continuation.
+Parent checkpoint: ./runs/009_trial/model.zip
+Training budget: 20.0 minutes
+
+FULL SETTINGS
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 8e-05,
+  "ent_coef": 0.006,
+  "start_states": [
+    "new_bark.state",
+    "post_egg.state"
+  ],
+  "exploration_reward": 0.01,
+  "map_reward": 0.5,
+  "story_reward": 35.0,
+  "xp_reward": 0.002,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 1052,
+  "return_home_reward": 10.0,
+  "battle_damage_reward": 0.01,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": "./runs/009_trial/model.zip",
+  "reason": "The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.\nInspection override: Repeated PPO trials obtain the egg but fail the return quest. Warm-start the actor from 766 explicitly scripted ordinary-button examples that return the egg from the policy-reached post-egg state. Features and critic stay fixed during imitation; use a KL penalty on 1911 early-game observations to preserve parent behavior. Then continue PPO for the remaining 20-minute budget at lr 0.00008. The teacher is TRAINING DATA, not a learned result; see reports/return_demonstration/teacher.mp4 and notes.txt, and reports/imitation_anchors. Preserve warm_start.zip and evaluate the final neural policy unassisted from canonical New Bark. Imitation applies only to 010, not automatically every continuation.",
+  "duration_seconds": 1200,
+  "battle_damage_reward_cap": 100,
+  "xp_reward_cap": 200,
+  "return_guide_version": 2,
+  "trainer_damage_reward": 0.05,
+  "trainer_damage_reward_cap": 200,
+  "imitation_run": "010_trial",
+  "demonstration_path": "assets/return_demonstration.npz",
+  "anchor_path": "assets/imitation_anchors.npz",
+  "imitation_updates": 1000,
+  "imitation_learning_rate": 0.001,
+  "imitation_anchor_weight": 1.0
+}
+
+IMITATION WARM-START
+{
+  "examples": 766,
+  "anchors": 1911,
+  "updates": 1000,
+  "initial_training_accuracy": 0.30809399485588074,
+  "final_training_accuracy": 0.9947780966758728,
+  "anchor_kl": 0.011302192695438862,
+  "action_counts": [
+    60.0,
+    11.0,
+    89.0,
+    19.0,
+    587.0,
+    0.0,
+    0.0
+  ],
+  "seconds": 2.8910000000614673,
+  "demonstration_sha256": "3989733dbb20e280bda83f13941d834b85fa46c3a3ad78c3ba9eea84e98fa277",
+  "anchor_sha256": "5f9e4f9a99873e5eed1b77869fa417a2b76b76640d00d4b5057e4535e4223f57",
+  "warning": "Training-data fit only; no gameplay success established by these numbers."
+}
+The teacher uses scripted ordinary buttons; only the trained network acts in evaluation. Both warm_start.zip and the PPO model are preserved.
+
+EVALUATION
+Starter: 2/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 0.50; mean maps: 2.50; fixed mean objective: 24.367.
+{
+  "model": ".\\runs\\010_trial\\model.zip",
+  "early_model": null,
+  "policy_architecture": "single neural policy",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 5,
+      "y": 3,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 0,
+      "trainer_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 22,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8113,
+      "objective": 4.22,
+      "shaped_return": -15.050000000001695,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 5,
+        "left": 12,
+        "right": 8122,
+        "up": 15,
+        "a": 36,
+        "b": 2,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 5,
+      "y": 3,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 0,
+      "trainer_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 22,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8112,
+      "objective": 4.22,
+      "shaped_return": -15.048000000001695,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 5,
+        "left": 12,
+        "right": 8121,
+        "up": 16,
+        "a": 36,
+        "b": 2,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 45,
+      "y": 14,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "experience_gain": 159,
+      "trainers_defeated": 0,
+      "battle_mode": 1,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 38,
+      "trainer_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 332,
+      "unique_maps": 3,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "ROUTE_29"
+      ],
+      "deaths": 0,
+      "idle_steps": 27,
+      "objective": 44.32,
+      "shaped_return": 12.617999999998775,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 1850,
+        "left": 2585,
+        "right": 739,
+        "up": 425,
+        "a": 1748,
+        "b": 569,
+        "start": 276
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 51,
+      "y": 6,
+      "starter": true,
+      "party": 1,
+      "max_level": 5,
+      "level_sum": 5,
+      "experience_gain": 135,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "cherrygrove_scene": 0,
+      "enemy_damage_total": 30,
+      "trainer_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 371,
+      "unique_maps": 3,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "ROUTE_29"
+      ],
+      "deaths": 0,
+      "idle_steps": 356,
+      "objective": 44.71,
+      "shaped_return": 16.21000000000353,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 1098,
+        "left": 1935,
+        "right": 935,
+        "up": 695,
+        "a": 1895,
+        "b": 938,
+        "start": 696
+      }
+    }
+  ],
+  "mean_objective": 24.3675,
+  "starter_rate": 0.5,
+  "mean_story": 0.5,
+  "max_badges": 0,
+  "max_level": 5,
+  "mean_maps": 2.5,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\010_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 70.375,
+  "finished": "2026-11-02T07:29:33.909498+01:00"
+}
+
+DECISION
+Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: evaluation.mp4; all frames decoded successfully.

@@ -1,0 +1,32 @@
+TRIAL 004 VIDEO REVIEW - 2026-11-02 05:34 BERLIN
+
+Evidence: full evaluation.mp4, saved middle/end frames, evaluation.json and the
+training result. The trial collected 1,000,112 new actions over 1200 seconds.
+
+The combat changes produced a real learned skill: the two sampled games defeated
+wild opponents and raised their starters to levels 9 and 12. The video shows enemy
+HP reduction, Tackle being used and the higher levels. Their XP gains are 484 and
+1192 including initial starter XP, versus 135 previously. This is distinct from
+the earlier scripted reward check. They also fainted two and six times, and did
+not reach the Mystery Egg within the fixed evaluation horizon.
+
+Both deterministic games regressed to the pre-starter lab loop, pressing A 8135
+times. Thus the overall mean objective fell from 66.35 to 35.745. No evaluation
+returned the egg or earned a badge. The new prospective criterion correctly failed.
+Better combat does not make this a better overall policy yet.
+
+Decision: trial 005 is already testing a lower learning rate and modestly more
+exploration, starting from preserved base model 003. Let this attempt finish and
+evaluate it before replacing its settings. For the following trial, explicitly
+continue model 005 rather than repeatedly restarting from the old navigation-only
+best model. This preserves any new combat learning long enough to combine it with
+the quest. Keep model 003 and every candidate as recovery options. Require the
+same canonical evaluation and return-to-Elm target, so continuation cannot be
+mistaken for proof of improvement.
+
+Source inspection confirms that the first rival encounter is triggered at
+Cherrygrove x33,y6 or y7 after receiving the egg. The return guide repeatedly
+reaching 2.846 (x33) may therefore identify a trainer-interaction bottleneck.
+This is an inference to verify in video, not a claim that the agent won that fight.
+Rival scene progression permits a loss and has no normal EVENT_BEAT trainer flag;
+the 'trainers_defeated' counter alone is insufficient to evaluate that encounter.

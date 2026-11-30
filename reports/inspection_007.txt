@@ -1,0 +1,26 @@
+TRIAL 007 VIDEO REVIEW - 2026-11-02 06:34 BERLIN
+
+The 20-minute trial added 1,015,456 actions. All four evaluation games acquired a
+starter, but both deterministic games then stood in the lab pressing B repeatedly.
+The two sampled games reached Route 30; one acquired the egg and reached level 6.
+Neither returned the egg; no badge was earned. Mean objective 51.1025. The MP4
+was inspected at middle/end frames and all 2049 frames decoded successfully.
+The target failed, so this is not a successful confirmation run.
+
+Trial 008 already tests the terrain-aware return guide. Its current training log
+includes a pending rival trainer battle at the actual trigger (33,7), and another
+episode in which the rival scene has ended. The latter does not establish victory:
+the game allows losing that encounter. These are training observations; the fresh
+recorded evaluation is still required.
+
+Next decision: continue model 008 for another 20-minute attempt, retaining the new
+terrain guide. Add separate modest credit for actual enemy damage in trainer
+battles, capped at 200 HP per episode, at reward 0.05/HP. The existing general
+100-HP damage budget was already exhausted in a stalled rival-battle episode,
+so the wild-combat cap inadvertently removed that intermediate learning signal.
+Wild-battle incentives remain capped. Trainer damage is not counted as winning,
+and the real egg-return target, fresh resets and fixed evaluation objective remain
+unchanged. The extra trainer reward is disabled in canonical evaluations.
+
+Model 003 remains preserved as the best completed base model by the fixed score.
+Later candidates continue as a separate branch to combine combat and quest skills.

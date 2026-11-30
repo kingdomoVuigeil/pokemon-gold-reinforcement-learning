@@ -1,0 +1,28 @@
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 0.00011999999999999999,
+  "ent_coef": 0.0072,
+  "start_states": [
+    "new_bark.state",
+    "new_bark.state",
+    "new_bark.state",
+    "route29_battle.state"
+  ],
+  "exploration_reward": 0.015,
+  "map_reward": 0.5,
+  "story_reward": 12.0,
+  "xp_reward": 0.01,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 547,
+  "return_home_reward": 5.0,
+  "battle_damage_reward": 0.05,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": ".\\runs\\003_trial\\model.zip",
+  "reason": "The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.",
+  "duration_seconds": 1200
+}

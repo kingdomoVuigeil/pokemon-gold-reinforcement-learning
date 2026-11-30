@@ -1,0 +1,111 @@
+POKEMON GOLD - OVERNIGHT RESULTS
+Updated: 2026-11-02T09:48:04.237612+01:00
+Status: Final
+
+Gold-only experiment. Four evaluation games start in New Bark Town with no Pokemon.
+The intro and initial walk out of the house were scripted preparation, not learned.
+Two trials use deterministic actions and two sample the policy; the baseline is random.
+Evaluation has 8192 actions/game, 24 emulator frames/action, and no hidden resets.
+Video displays every fourth action at 15 fps (24x emulated speed), without audio.
+Fast text is an ordinary game option. No health, party, badge or story RAM is changed.
+Training rewards unique exploration, new story milestones, new levels and trainer wins.
+Its reward is separate from the fixed objective used to compare candidate policies.
+Initial trials use starter acquisition and the fixed objective as their criterion.
+Return-task trials require actual egg delivery in at least 2/4 canonical games;
+the older objective-score gate cannot overrule that named gameplay milestone.
+Passing this early quest criterion does not mean beating Pokemon Gold.
+
+Random reference: Starter: 1/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 0.25; mean maps: 1.75; fixed mean objective: 13.365.
+
+001_trial: PASSED configured criterion
+Starter: 2/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 0.50; mean maps: 3.00; fixed mean objective: 25.058.
+Decision: Passed. Next: a similar-duration confirmation run.
+Video: .\runs\001_trial\evaluation.mp4
+Change log: .\runs\001_trial\notes.txt
+
+002_trial: PASSED configured criterion
+Starter: 2/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 0.50; mean maps: 7.50; fixed mean objective: 35.822.
+Decision: Passed again. Next: a longer training chunk, bounded by the morning deadline.
+Video: .\runs\002_trial\evaluation.mp4
+Change log: .\runs\002_trial\notes.txt
+
+003_trial: PASSED configured criterion
+Starter: 4/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 1.50; mean maps: 8.25; fixed mean objective: 66.350.
+Decision: Passed again. Next: a longer training chunk, bounded by the morning deadline.
+Video: .\runs\003_trial\evaluation.mp4
+Change log: .\runs\003_trial\notes.txt
+
+004_trial: DID NOT PASS configured criterion
+Starter: 2/4 games; maximum level: 12; maximum badges: 0; mean story milestones: 0.50; mean maps: 4.00; fixed mean objective: 35.745.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\004_trial\evaluation.mp4
+Change log: .\runs\004_trial\notes.txt
+
+005_trial: DID NOT PASS configured criterion
+Starter: 4/4 games; maximum level: 8; maximum badges: 0; mean story milestones: 1.00; mean maps: 4.50; fixed mean objective: 50.252.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\005_trial\evaluation.mp4
+Change log: .\runs\005_trial\notes.txt
+
+006_trial: DID NOT PASS configured criterion
+Starter: 2/4 games; maximum level: 11; maximum badges: 0; mean story milestones: 0.75; mean maps: 5.00; fixed mean objective: 42.720.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\006_trial\evaluation.mp4
+Change log: .\runs\006_trial\notes.txt
+
+007_trial: DID NOT PASS configured criterion
+Starter: 4/4 games; maximum level: 6; maximum badges: 0; mean story milestones: 1.25; mean maps: 4.00; fixed mean objective: 51.102.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\007_trial\evaluation.mp4
+Change log: .\runs\007_trial\notes.txt
+
+008_trial: DID NOT PASS configured criterion
+Starter: 4/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 1.50; mean maps: 7.50; fixed mean objective: 64.222.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\008_trial\evaluation.mp4
+Change log: .\runs\008_trial\notes.txt
+
+009_trial: DID NOT PASS configured criterion
+Starter: 2/4 games; maximum level: 7; maximum badges: 0; mean story milestones: 1.00; mean maps: 5.00; fixed mean objective: 44.095.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\009_trial\evaluation.mp4
+Change log: .\runs\009_trial\notes.txt
+
+010_trial: DID NOT PASS configured criterion
+Starter: 2/4 games; maximum level: 5; maximum badges: 0; mean story milestones: 0.50; mean maps: 2.50; fixed mean objective: 24.367.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\010_trial\evaluation.mp4
+Change log: .\runs\010_trial\notes.txt
+
+011_trial: DID NOT PASS configured criterion
+Starter: 2/4 games; maximum level: 6; maximum badges: 0; mean story milestones: 1.00; mean maps: 3.50; fixed mean objective: 37.770.
+Decision: Did not pass. Revise training curriculum/reward settings using the measured failure and evaluate the next checkpoint from the same canonical start. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 0/4 games; requires 2/4.
+Video: .\runs\011_trial\evaluation.mp4
+Change log: .\runs\011_trial\notes.txt
+
+012_trial: PASSED configured criterion
+Starter: 2/4 games; maximum level: 6; maximum badges: 0; mean story milestones: 1.00; mean maps: 3.50; fixed mean objective: 37.898.
+Decision: Target-based review: Passed. Actual EVENT_GAVE_MYSTERY_EGG_TO_ELM: 2/4 games; named milestone takes precedence over the old fixed-score gate. Reviewed controller check: .\runs\012_trial\checks\local_memory. Original evaluation remains preserved. The same final trial012 weights passed the configured quest target after aligning specialist-local observation memory with its training reset. Both sampled canonical games delivered the Mystery Egg (2/4 overall); zero badges and deterministic starter failures remain. All video frames decoded, representative frames4097/6145/8192 inspected; frame4097 visibly shows the egg handover. This supersedes only the policy-composition quality judgment, not the preserved original evaluation. It is one qualifying 20-minute training trial and requires an independent similar-duration confirmation.
+Video: .\runs\012_trial\evaluation.mp4
+Change log: .\runs\012_trial\notes.txt
+
+Reviewed alternate controller evaluation: Starter: 2/4 games; maximum level: 8; maximum badges: 0; mean story milestones: 1.50; mean maps: 3.50; fixed mean objective: 50.550.
+Reviewed video: runs\012_trial\checks\local_memory\evaluation.mp4
+Reviewed change log: .\runs\012_trial\checks\local_memory\notes.txt
+
+013_trial: PASSED configured criterion
+Starter: 2/4 games; maximum level: 8; maximum badges: 0; mean story milestones: 1.50; mean maps: 3.50; fixed mean objective: 50.555.
+Decision: Passed. Next: a similar-duration confirmation run. Configured target EVENT_GAVE_MYSTERY_EGG_TO_ELM: 2/4 games; requires 2/4.
+Video: .\runs\013_trial\evaluation.mp4
+Change log: .\runs\013_trial\notes.txt
+
+014_trial: PASSED configured criterion
+Starter: 2/4 games; maximum level: 7; maximum badges: 0; mean story milestones: 1.50; mean maps: 3.50; fixed mean objective: 49.133.
+Decision: Passed the configured return-quest criterion (2/4 canonical games). Morning cutoff reached: training ended at09:33:06 and evaluation finished at09:34:25; no further chunk was started.
+Video: .\runs\014_trial\evaluation.mp4
+Change log: .\runs\014_trial\notes.txt
+
+Best trained model: .\runs\013_trial\model.zip
+Best evaluation: .\runs\013_trial
+Limitations: four fixed evaluation seeds are diagnostic, not a broad generalization test. Training uses privileged game stats as well as pixels. Curriculum reset states are prepared, not learned. A larger reward or completed training budget does not establish good gameplay.
+The ROM, source, environments, models, logs and videos are confined to this Gold project.

@@ -1,0 +1,7 @@
+TRIAL 009 — REVIEWED 2 NOVEMBER, 07:09 BERLIN
+
+The separate trainer damage reward did not solve the quest. Both sampled games obtained the Mystery Egg and reached level 7, but neither returned it. Trainer damage remained zero and the rival scene remained pending. Both deterministic games stalled outside Elm's lab with no starter (8182 of 8192 actions were Up). No badges. Mean fixed objective 44.09, starter rate 2/4, return-egg rate 0/4.
+
+Inspected recorded frames at actions 4097 and 8192: greedy players visibly face the exterior lab wall. One sampled player reaches Mr. Pokemon's house; the other is in combat/transition. These images agree with RAM milestones, not a successful completed return. Full MP4 verification is recorded in evaluation.json and notes.txt.
+
+Decision: trial 010 now uses a documented imitation warm-start of the actor, followed by PPO. This addresses a missing behavior sequence directly instead of relying only on more reward shaping. Its ordinary-button scripted teacher returned the egg, but that teacher is not counted as a learned result. A KL penalty constrains early-game forgetting; actual canonical evaluation will determine whether the trained network improved. Initial imitation fit was 99.48% on training examples, with anchor KL 0.0113; these are optimization checks, not game performance. Both the warm-start and final PPO checkpoints are preserved.

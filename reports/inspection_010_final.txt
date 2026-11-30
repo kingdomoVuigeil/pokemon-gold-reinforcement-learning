@@ -1,0 +1,7 @@
+TRIAL 010 FINAL REVIEW — 2 NOVEMBER, 07:45 BERLIN
+
+The one-demonstration warm start followed by 20 minutes of PPO regressed. Canonical fixed mean objective 24.3675, two starters, no Mystery Eggs, no returns, no badges. Deterministic games pressed Right over 8100 times and stopped at Elm's starter table without choosing a Pokemon. Sampled games remained on Route 29, one having earned only 24 battle XP and the other none.
+
+Inspected the actual recorded grid at actions 4097 and 8192: greedy players face the starter table; sampled players are in battle/bag menus or Route 29 grass. Budget completion and high explained variance did not imply gameplay improvement. Full MP4/metrics and settings are under runs/010_trial. The separate imitation-only and post-egg checks also failed; see inspection_010_imitation.txt.
+
+Decision already applied in trial 011: separate the early-game and return neural policies, broaden training demonstrations, augment visit history, and train only the later return task. All previous checkpoints preserved; no Red-project changes.

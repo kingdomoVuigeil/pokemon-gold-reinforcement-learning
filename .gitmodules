@@ -1,0 +1,6 @@
+[submodule "vendor/pokegold"]
+	path = vendor/pokegold
+	url = https://github.com/pret/pokegold.git
+[submodule "vendor/gymboy"]
+	path = vendor/gymboy
+	url = https://github.com/nobodyPerfecZ/gymboy.git

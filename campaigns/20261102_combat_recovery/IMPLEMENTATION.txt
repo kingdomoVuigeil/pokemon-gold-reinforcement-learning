@@ -1,0 +1,23 @@
+POKEMON GOLD: COMBAT AND RECOVERY IMPLEMENTATION
+
+Root cause: the old training demonstrator explicitly selected RUN in wild battles.
+
+Changed:
+- Training-only battle teacher selects Fight and usable damaging moves; wild critical-health exceptions are permitted, trainer fleeing is not taught.
+- Separate neural combat policy with read-only HP, PP, move power/type, menu cursor and battle-context observations. Evaluation uses the learned policy, no scripted action overrides.
+- Real completed-battle ledger: wins, escapes, losses and escapes while healthy. No reward-only success claims.
+- Exclude obsolete battle demonstrations from navigation rehearsal.
+- House/menu corrective data, bedroom/lab/route curriculum, then measured house-exit repair with 40 percent map-focused rehearsal and two focused workers.
+- Early development rejection prevents expensive checks of visibly poor candidates.
+- Frozen model selection, unique save preparation, same-model and disjoint-cohort gate before Violet City, then the analogous gate before first badge. Assessment starts never enter training.
+- Dashboard: improvement control, battle metrics, full-quest battle counts, selected model summary, slower video playback, plain-text change logs and current report.
+- Parent stop requests reach nested stages; one shared Gold lock prevents overlapping experiments. Saved models/evaluations are immutable.
+
+Verification:
+9 environment/transfer/gate regression tests passed, including the extended same-model and unique-start gate checks.
+6 combat/control/rehearsal checks passed, including read-only observations, actual battle outcome, usable move selection, focused rehearsal and nested stop handling.
+JavaScript syntax check passed. Browser showed live stats, disabled duplicate-start controls and battle metrics without console errors.
+
+Measured gameplay and videos are in RESULTS.html / RESULTS.txt. Prepared combat success is not full quest reliability. Critical-health escape and high-level/gym performance remain unproven until separately measured.
+
+Only PokemonGoldExperiments was modified.

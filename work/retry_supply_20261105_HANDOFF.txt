@@ -1,0 +1,54 @@
+INDIGO RETRY SUPPLY HANDOFF — 2026-11-05 09:42 UTC
+Prepared for the user-authorized seven-hour continuation ending16:34:28 UTC.
+No emulator or fleet launch; main agent owns integration and real menu replay.
+
+Changed only indigo_supply.py and verify_indigo_supply.py. The previous four
+supply/recovery source+test files were preserved under
+work/retry_supply_20261105_before. LeagueRecovery is intentionally unchanged.
+
+Hook before the existing supply.action on every guided eight-badge action:
+  supply.observe_retry(env, league_losses=teacher.league_losses,
+                       center_healed=teacher.league_indigo_healed)
+The caller's loss counter must be the existing count of completed losses whose
+battle starts were observed in League rooms. A newly attached helper baselines
+that count; an old saved count or return warp does not invent a fresh loss.
+
+A refill requires a count increase below the unchanged three-loss cap, a false
+heal observation after that loss, then the caller's new nurse-heal proof, plus
+actual full lead HP, cleared status and full PP while outside battle in Indigo.
+It reopens the same helper once. Initial7500 + refill6000 =13500 maximum total;
+reserve at least3000; at most700 buttons/trip and1400 lifetime. Both cash debit
+and exact target inventory delta prove every purchase. Existing stock offsets
+actual deficits. A loss with enough supplies consumes no refill allowance;
+a later actual loss can still qualify. A partial unaffordable plan reports
+shortfalls and ready=false. No loop or additional loss allowance is granted.
+
+Default initial recovery target remains four, isolating restock from quantity.
+Optional initial_hp_recoveries=5 can be compared separately under the same7500
+initial ceiling. Five Hyper Potions plus one Revive cost7500 only when existing
+Full Heal stock suffices. This is not the default production behavior.
+Refill target remains four HP recovery equivalents, two status cures, one revive,
+crediting current items. Three20HP Potions are not three full lead recoveries.
+
+Lifetime spent/buttons/history remain cumulative across trips. Telemetry also
+exposes trip_spent, trip_buttons, limits, refills_used/remaining, refill_loss,
+observed_league_losses, retry_reason, current plan and exact deficits.
+
+Validation:42 fake-environment supply/recovery checks pass:
+.venv/Scripts/python.exe -m unittest policy_lab.verify_indigo_supply policy_lab.verify_league_recovery -q
+Regressions exercise exact13500 transaction evidence; no historical/stale loss
+or heal inference; actual HP/status/PP requirements; correct map/no battle;
+three-loss guard; invalid/regressed counts; one refill; already-stocked loss;
+per-trip/lifetime limits; reserve/shortfalls; optional five target; no RAM writes.
+These tests do not establish live-menu performance; main must replay the real
+post-loss/free-heal/shop sequence and retain MP4+notes before source adoption.
+
+No PP-readiness threshold or recovery lifetime800buttons/12items was changed.
+Those finite existing limits may still bind after repeated League failures;
+this patch is not a claim that all League readiness or Lance combat is solved.
+The first actual prelaunch horizon bug/fix remains documented in review09;
+startup/deadline/source-window changes are root-owned, not part of this patch.
+
+SOURCE HASHES AT HANDOFF
+51543a169e734540b4fda243de6118304cd37922f9f5abd1f5ea22dec111d811  policy_lab/indigo_supply.py
+d03e03a6b0412b625d5f218541fe813ccaf94cfed1d5806ac4c338521464abf9  policy_lab/verify_indigo_supply.py

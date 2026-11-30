@@ -1,0 +1,80 @@
+{
+  "sources": [
+    {
+      "name": "return_demonstration",
+      "examples": 766,
+      "sha256": "3989733dbb20e280bda83f13941d834b85fa46c3a3ad78c3ba9eea84e98fa277"
+    },
+    {
+      "name": "return_demo_801",
+      "examples": 1079,
+      "sha256": "75117035cb9938b06adc89d5ba67250963af37b93de1333b0c863cfcb7e6ea58"
+    },
+    {
+      "name": "return_demo_802",
+      "examples": 677,
+      "sha256": "8c055e4d0c84959d58931c5a3a8a3654d2e237f560fc8d7b0a52d57b2beee6bd"
+    },
+    {
+      "name": "return_demo_803",
+      "examples": 1092,
+      "sha256": "e107fdc9cd2e46edc4ff50ec0930e72ece012656dd311a7bccfd32d77d13e4b5"
+    },
+    {
+      "name": "return_demo_804",
+      "examples": 736,
+      "sha256": "c0c1f7fef5aed6359292bf32e1e145c3082dce5c7dc7a9cd339f8820be14f7c1"
+    },
+    {
+      "name": "return_demo_805",
+      "examples": 1167,
+      "sha256": "9496b6844fe07620842fa1da7382c289703e02e72a225fc26326a556770007b2"
+    },
+    {
+      "name": "return_demo_806",
+      "examples": 682,
+      "sha256": "0f0d6969db70b3b568d1cebacceac0b106743b7513137aa451520e441c3877dd"
+    },
+    {
+      "name": "return_demo_811",
+      "examples": 1073,
+      "sha256": "fcc8c39e7c27b18ee381a5c813addecb872824e609edaea8c1b85fa717f7b9a5"
+    },
+    {
+      "name": "return_demo_812",
+      "examples": 1374,
+      "sha256": "f546dba1c6b62806a947d86a98735386351b6e92e9b958db3f48faf686d84508"
+    },
+    {
+      "name": "return_demo_813",
+      "examples": 1368,
+      "sha256": "9aa4eb4f6ac8847db5639b6c8319cfb93da2dcc59430137c015b60151c3ef7a8"
+    },
+    {
+      "name": "return_demo_814",
+      "examples": 555,
+      "sha256": "347f7a8200ba7b8a7783da116bd9ad82c649dc28b73a699e0619e88b833dffef"
+    },
+    {
+      "name": "return_demo_815",
+      "examples": 1397,
+      "sha256": "85ae94749a0532f2b5629bc78c042f7cd2932becf7cc0a5121a6c3b23248b5a0"
+    },
+    {
+      "name": "return_demo_816",
+      "examples": 1376,
+      "sha256": "0b82a65796e0b95b6511ff008094ea8e073d218f1526a84f20d6366a45f0b3cf"
+    }
+  ],
+  "examples": 13342,
+  "actions": [
+    777,
+    144,
+    1152,
+    252,
+    11017,
+    0,
+    0
+  ],
+  "note": "All sources are scripted training data, six with exploratory perturbations. They are not neural-policy successes."
+}

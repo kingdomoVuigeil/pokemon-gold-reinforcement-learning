@@ -1,0 +1,193 @@
+{
+  "model": ".\\runs\\004_trial\\model.zip",
+  "games": [
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 6,
+      "y": 4,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 21,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8108,
+      "objective": 4.21,
+      "shaped_return": -15.060000000001699,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 28,
+        "left": 9,
+        "right": 7,
+        "up": 9,
+        "a": 8135,
+        "b": 4,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ELMS_LAB",
+      "x": 6,
+      "y": 4,
+      "starter": false,
+      "party": 0,
+      "max_level": 0,
+      "level_sum": 0,
+      "experience_gain": 0,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 0,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 0,
+      "story_events": [],
+      "unique_tiles": 21,
+      "unique_maps": 2,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN"
+      ],
+      "deaths": 0,
+      "idle_steps": 8108,
+      "objective": 4.21,
+      "shaped_return": -15.060000000001699,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 28,
+        "left": 9,
+        "right": 7,
+        "up": 9,
+        "a": 8135,
+        "b": 4,
+        "start": 0
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 46,
+      "y": 14,
+      "starter": true,
+      "party": 1,
+      "max_level": 9,
+      "level_sum": 9,
+      "experience_gain": 484,
+      "trainers_defeated": 0,
+      "battle_mode": 1,
+      "enemy_damage_total": 246,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 354,
+      "unique_maps": 6,
+      "visited_maps": [
+        "ELMS_HOUSE",
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "PLAYERS_HOUSE_2F",
+        "ROUTE_29"
+      ],
+      "deaths": 2,
+      "idle_steps": 35,
+      "objective": 62.54,
+      "shaped_return": 13.879999999997935,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 605,
+        "left": 5496,
+        "right": 327,
+        "up": 556,
+        "a": 591,
+        "b": 445,
+        "start": 172
+      }
+    },
+    {
+      "steps": 8192,
+      "map": "ROUTE_29",
+      "x": 45,
+      "y": 15,
+      "starter": true,
+      "party": 1,
+      "max_level": 12,
+      "level_sum": 12,
+      "experience_gain": 1192,
+      "trainers_defeated": 0,
+      "battle_mode": 0,
+      "enemy_damage_total": 810,
+      "return_progress_max": 0.0,
+      "badges": 0,
+      "story_count": 1,
+      "story_events": [
+        "EVENT_GOT_A_POKEMON_FROM_ELM"
+      ],
+      "unique_tiles": 402,
+      "unique_maps": 6,
+      "visited_maps": [
+        "ELMS_LAB",
+        "NEW_BARK_TOWN",
+        "PLAYERS_HOUSE_1F",
+        "PLAYERS_HOUSE_2F",
+        "ROUTE_29",
+        "ROUTE_29_ROUTE_46_GATE"
+      ],
+      "deaths": 6,
+      "idle_steps": 138,
+      "objective": 72.02,
+      "shaped_return": 17.42400000000065,
+      "start_state": "new_bark.state",
+      "action_counts": {
+        "down": 1388,
+        "left": 1489,
+        "right": 681,
+        "up": 1200,
+        "a": 2590,
+        "b": 520,
+        "start": 324
+      }
+    }
+  ],
+  "mean_objective": 35.745,
+  "starter_rate": 0.5,
+  "mean_story": 0.5,
+  "max_badges": 0,
+  "max_level": 12,
+  "mean_maps": 4.0,
+  "horizon": 8192,
+  "seeds": [
+    1200,
+    1201,
+    1202,
+    1203
+  ],
+  "policy_modes": [
+    "deterministic",
+    "deterministic",
+    "sampled",
+    "sampled"
+  ],
+  "video": ".\\runs\\004_trial\\evaluation.mp4",
+  "video_frames": 2049,
+  "video_duration": 136.6,
+  "elapsed_seconds": 72.73399999993853,
+  "finished": "2026-11-02T05:21:05.988310+01:00"
+}

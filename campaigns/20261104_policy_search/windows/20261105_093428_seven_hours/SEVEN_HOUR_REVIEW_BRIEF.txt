@@ -1,0 +1,26 @@
+POKEMON GOLD - NEW SEVEN-HOUR REVIEW WINDOW
+Explicit user request: Okay continue for 7 hours with the system where you check once an hour
+Window ID:20261105_093428_seven_hours
+Start:2026-11-05T09:34:28Z =10:34:28Berlin5Nov2026.
+Fixed end:2026-11-05T16:34:28Z =17:34:28Berlin5Nov2026.
+Seven scheduled reviews:2026-11-05T10:34:28Z, 2026-11-05T11:34:28Z, 2026-11-05T12:34:28Z, 2026-11-05T13:34:28Z, 2026-11-05T14:34:28Z, 2026-11-05T15:34:28Z, 2026-11-05T16:34:28Z
+This is a new explicit authorization. The previous ten-hour window is complete and archived at:.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\previous_window
+Read this brief, hourly_review_window.json,control.json,ACTIVE_SEARCH.json,the shared log,current session/worker states and new completed evaluation.json/notes.txt first. Use active control session; do not hard-code old sessions. Dashboard:http://127.0.0.1:8791/policy-search.
+
+GOAL AND KNOWN BLOCKERS
+Goal: actual canonical Elite Four+Lance+Hall, speed in emulator frames. Prior final two paired seeds:8/8candidateeightbadges,5/8actualWaterfall,4/8orderedEliteFour,0/8Lance/Hall. Baseline0/2badges. Five interrupted third games are partial, not completed games.
+Next evidence-backed work: (1) Goldenrod TM41 purchase at mandatory visit, actual Blackthorn Cut deletion and ThunderPunch teaching toTyphlosion, then measured Lance A/B; (2) exact-deficit bounded retry-aware Indigo supplies, preserve current3loss cap; (3) reliable actualWaterfallcarrier/learning gate and capture diagnosis. Read previous final NEXT_BATTLE_DECISION and audits. Do not treat hypotheses as fixes before actual replay and fresh confirmation.
+
+WORK RULES
+Gold only:.. Do not touch siblingPokemonRedExperiments. Keep5localpolicyfamilies,5completedgamespergeneration and shared locked findings; successor retains proven behavior. Preserve baseline parameters/checkpoints/canonical start and all old source snapshots/states/MP4/notes. Frozen neural weights plus labelled scripted controllers are not neural retraining. Report actual neural training separately if introduced.
+Every evaluation, including failures/no-change, must retain actualMP4 and plaintext explanation of changes,rationale,outcome. Inspect decodedMP4frames and strict game milestones, not reward or finished budgets. Prepared-save diagnostics are distinct from uninterrupted canonical starts. Strict orderedLeague/Lance/Hall proof remains unchanged.
+Only oneGoldexperimentlock owner. Do not launch duplicate supervisors/overlapping diagnostics/trainers. Gracefully drain fleet before changing frozen runtime; newsource-frozen sessions inherit prior evidence. Other coding agents may support isolated files; main owns the sole diagnostic emulator until root releases. Respect resourceguards/plateau/losslimits; diagnose pauses before restart. Avoid thousands of identical failures and blindbudgetincreases.
+At each due review: compare fivefamilies, identify bottleneck, implement+test justified adjustments, re-evaluate, write timestamped report under .\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\reviews, append through policy_lab.common.append_event and record scheduledslot/status/outcome inwindowJSON. Deduplicate slots; onlycompletedreviews count. Preserve interrupted work and resume it safely.
+
+DEADLINE
+Fixed end16:34:28UTC, noextension. Stop launching newlongtasks nearend. Onseventhreview OR first invocation at/afterdeadline, evaluate, gracefullypauseworkers preservingcurrentstates/MP4/notes, compile bestverifiedvideo+changelogs+honestmilestones, markwindowinactive anddisable THIS newheartbeat withautomation_update. Never automatically renew or reviveobsoleteNovember2/oldtenhourautomations. A lateinvocation finalizes safely.
+
+OPERATIONS
+Python:.venv/Scripts/python.exe. frompolicy_lab.controlimportsnapshot,stop,start. Inspectprocesses+lock first. start({'new_session':True})freezescurrentnewwindowdeadline; neverresumeexpiredoldsession. Window guard enforcesdeadline locally evenifheartbeatlate. Sourcebefore:.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\source_before.
+Sharedjournal:.\campaigns\20261104_policy_search\SHARED_LOG.txt
+Currentstartupnotes:.\campaigns\20261104_policy_search\windows\20261105_093428_seven_hours\STARTUP_NOTES.txt

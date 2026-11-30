@@ -1,0 +1,9 @@
+{
+  "parent_model": "./runs/011_trial/model.zip",
+  "duration_seconds": 1200,
+  "learning_rate": 0.00004,
+  "ent_coef": 0.004,
+  "start_states": ["post_egg.state", "post_egg.state", "post_egg.state", "post_egg.state", "return_lab.state"],
+  "evaluation_switch_after_house_exit": true,
+  "reason": "Continue the return specialist from 011; do not roll back or repeat imitation. Its warm-start canonical video exposed a stage mismatch: the egg flag changes inside Mr Pokemon's house, while return training begins outside. Keep the early neural policy in that house until exit before switching to the return network. Training telemetry reaches Elm's lab but has no completed egg deliveries, so add 20% legitimate lab-entry curriculum resets to practice the final conversation. assets/return_lab.state was prepared by ordinary scripted buttons, recorded under reports/lab_curriculum_capture, and is training-only. Remaining 80% resets retain the full return route. Canonical evaluation still begins in New Bark and every evaluation button comes from a neural policy. Slightly restore exploration for the missed interaction. Inspect full 011 and 012 videos before claiming progress."
+}

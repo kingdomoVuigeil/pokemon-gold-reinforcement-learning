@@ -1,0 +1,28 @@
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 0.00015,
+  "ent_coef": 0.006,
+  "start_states": [
+    "new_bark.state",
+    "new_bark.state",
+    "new_bark.state",
+    "route29_battle.state"
+  ],
+  "exploration_reward": 0.015,
+  "map_reward": 0.5,
+  "story_reward": 12.0,
+  "xp_reward": 0.01,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 446,
+  "return_home_reward": 5.0,
+  "battle_damage_reward": 0.05,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": "./runs/003_trial/model.zip",
+  "reason": "20-minute PPO trial from New Bark Town; learn from game pixels, local visit map and Gold-specific stats.\nInspection override: The long run learned starter acquisition in all four evaluation games and the Mystery Egg in the sampled games, but deterministic games now stall in battles and no game returns the egg. Add a story-gated, non-repeatable return-to-Elm guide, reward real enemy HP reduction, increase XP emphasis, and use 25% policy-reached wild-battle resets for combat practice. Retain 75% canonical town training resets and 100% canonical evaluation resets. Require returning the egg in at least two evaluation games before calling this new phase successful. See reports/intervention_003.txt and reports/battle_curriculum/notes.txt.",
+  "duration_seconds": 1200
+}

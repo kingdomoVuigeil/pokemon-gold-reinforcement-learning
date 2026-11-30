@@ -1,0 +1,32 @@
+TRIAL 002 VIDEO INSPECTION - 2026-11-02 03:52 BERLIN
+
+Reviewed evaluation.mp4 frames at actions 1025, 4097 and 8192, evaluation.json,
+training_result.json, and the live log of trial 003.
+
+The confirmation trained another 1,111,976 actions in 1200 seconds, continuing
+trial 001's checkpoint. Both sampled-policy games obtained a starter, reached
+Cherrygrove City and visited Route 30. They explored 11 and 15 maps respectively,
+versus five each previously. Their images show genuine travel to the new town.
+The fixed mean objective rose from 25.0575 to 35.8225 (random: 13.365).
+
+Both deterministic games still fail: they now enter Elm's lab but stall there for
+8127 actions, without choosing a starter. Neither sampled game earned a badge,
+raised its Pokemon above level 5 or completed another tracked story milestone.
+This is improved sampled navigation, not reliable deterministic play or good
+battle performance. The score must not be presented as completing the game.
+
+Decision: the repeated early-game improvement meets the declared criterion, so
+the user-requested long run has begun (trial 003, two hours, same settings and
+trial 002 parent). Allow this longer learning interval while monitoring whether
+navigation, battle progress and story milestones improve. Deterministic stalling
+and level-5 stagnation remain explicit failure modes for the next recorded check.
+
+Instrumentation change for subsequent evaluations: record total experience
+gained, trainer flags newly completed, current battle mode, and per-button action
+counts for each game. These diagnostic fields do not change observations, rewards,
+policy actions, evaluation starting point or objective. They will help distinguish
+fleeing/repeated button presses from actual combat learning. The active trainer
+keeps its already-loaded environment code; it is not restarted or modified.
+
+Video: runs/002_trial/evaluation.mp4 (2049 frames decoded successfully).
+Next run explanation: runs/003_trial/notes.txt.

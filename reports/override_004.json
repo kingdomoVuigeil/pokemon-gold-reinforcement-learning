@@ -1,0 +1,16 @@
+{
+  "reason": "The long run learned starter acquisition in all four evaluation games and the Mystery Egg in the sampled games, but deterministic games now stall in battles and no game returns the egg. Add a story-gated, non-repeatable return-to-Elm guide, reward real enemy HP reduction, increase XP emphasis, and use 25% policy-reached wild-battle resets for combat practice. Retain 75% canonical town training resets and 100% canonical evaluation resets. Require returning the egg in at least two evaluation games before calling this new phase successful. See reports/intervention_003.txt and reports/battle_curriculum/notes.txt.",
+  "duration_seconds": 1200,
+  "parent_model": "./runs/003_trial/model.zip",
+  "start_states": ["new_bark.state", "new_bark.state", "new_bark.state", "route29_battle.state"],
+  "return_home_reward": 5.0,
+  "battle_damage_reward": 0.05,
+  "xp_reward": 0.01,
+  "exploration_reward": 0.015,
+  "learning_rate": 0.00015,
+  "n_epochs": 6,
+  "ent_coef": 0.006,
+  "stuck_reset_steps": 4096,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2
+}

@@ -1,0 +1,21 @@
+2026-11-02T12:23:47.749878+01:00
+FAILURE
+Traceback (most recent call last):
+  File ".\v2\pipeline.py", line 126, in <module>
+    try:run(a.rounds,a.seconds)
+        ^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\v2\pipeline.py", line 98, in run
+    baseline=load_or_evaluate(CAMPAIGN/'assessments/baseline_batch1',ROOT/'best_agent/early_policy.zip',ROOT/'best_agent/return_policy.zip',batch=0,label='baseline')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\v2\pipeline.py", line 27, in load_or_evaluate
+    result=evaluate(actual,*args,**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\v2\evaluate.py", line 133, in evaluate
+    if stop_requested(folder):raise RuntimeError('Stopped by marker; partial assessment rejected')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Stopped by marker; partial assessment rejected
+
+
+2026-11-02T12:58:08.719599+01:00
+FINAL DECISION: all requested training/evaluation mechanisms are implemented and a bounded comparison was completed. Deterministic performance improved substantially; sampled improvement is small and not established as statistically significant. The remaining target is house/menu/NPC recovery from broader independent training starts. Violet City and badge objectives are implemented but deliberately locked. All original checkpoints and sibling project remain unchanged. Training and evaluation processes exited.
+

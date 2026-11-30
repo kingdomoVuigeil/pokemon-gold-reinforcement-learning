@@ -1,0 +1,181 @@
+{
+  "training": [
+    {
+      "trial": "001",
+      "steps": 1110256,
+      "seconds": 1200.015999999945,
+      "starters": 2,
+      "parent": ""
+    },
+    {
+      "trial": "002",
+      "steps": 1111976,
+      "seconds": 1200.0,
+      "starters": 2,
+      "parent": "\\001_trial\\model.zip"
+    },
+    {
+      "trial": "003",
+      "steps": 3629064,
+      "seconds": 3951.219000000041,
+      "starters": 4,
+      "parent": "\\002_trial\\model.zip"
+    },
+    {
+      "trial": "004",
+      "steps": 1000112,
+      "seconds": 1200.0310000000754,
+      "starters": 2,
+      "parent": "/003_trial/model.zip"
+    },
+    {
+      "trial": "005",
+      "steps": 1003184,
+      "seconds": 1200.015999999945,
+      "starters": 4,
+      "parent": "\\003_trial\\model.zip"
+    },
+    {
+      "trial": "006",
+      "steps": 977088,
+      "seconds": 1200.015999999945,
+      "starters": 2,
+      "parent": "/005_trial/model.zip"
+    },
+    {
+      "trial": "007",
+      "steps": 1015456,
+      "seconds": 1200.015000000014,
+      "starters": 4,
+      "parent": "/006_trial/model.zip"
+    },
+    {
+      "trial": "008",
+      "steps": 999432,
+      "seconds": 1201.609000000055,
+      "starters": 4,
+      "parent": "/007_trial/model.zip"
+    },
+    {
+      "trial": "009",
+      "steps": 980784,
+      "seconds": 1200.015999999945,
+      "starters": 2,
+      "parent": "/008_trial/model.zip"
+    },
+    {
+      "trial": "010",
+      "steps": 974856,
+      "seconds": 1200.234999999986,
+      "starters": 2,
+      "parent": "/009_trial/model.zip"
+    },
+    {
+      "trial": "011",
+      "steps": 991240,
+      "seconds": 1201.7970000000205,
+      "starters": 2,
+      "parent": "/010_trial/model.zip"
+    },
+    {
+      "trial": "012",
+      "steps": 952096,
+      "seconds": 1200.0,
+      "starters": 2,
+      "parent": "/011_trial/model.zip"
+    },
+    {
+      "trial": "013",
+      "steps": 950280,
+      "seconds": 1200.859000000055,
+      "starters": 2,
+      "parent": "/012_trial/model.zip"
+    },
+    {
+      "trial": "014",
+      "steps": 2733256,
+      "seconds": 3365.015999999945,
+      "starters": 2,
+      "parent": "\\013_trial\\model.zip"
+    }
+  ],
+  "evaluations": [
+    [
+      {
+        "seed": 1200,
+        "mode": "deterministic",
+        "tiles": 9,
+        "starter": false,
+        "received": null,
+        "delivery": null,
+        "badges": 0
+      },
+      {
+        "seed": 1201,
+        "mode": "deterministic",
+        "tiles": 9,
+        "starter": false,
+        "received": null,
+        "delivery": null,
+        "badges": 0
+      },
+      {
+        "seed": 1202,
+        "mode": "sampled",
+        "tiles": 438,
+        "starter": true,
+        "received": 1665,
+        "delivery": 3050,
+        "badges": 0
+      },
+      {
+        "seed": 1203,
+        "mode": "sampled",
+        "tiles": 466,
+        "starter": true,
+        "received": 2055,
+        "delivery": 4235,
+        "badges": 0
+      }
+    ],
+    [
+      {
+        "seed": 2400,
+        "mode": "deterministic",
+        "tiles": 9,
+        "starter": false,
+        "received": null,
+        "delivery": null,
+        "badges": 0
+      },
+      {
+        "seed": 2401,
+        "mode": "deterministic",
+        "tiles": 9,
+        "starter": false,
+        "received": null,
+        "delivery": null,
+        "badges": 0
+      },
+      {
+        "seed": 2402,
+        "mode": "sampled",
+        "tiles": 509,
+        "starter": true,
+        "received": 5100,
+        "delivery": null,
+        "badges": 0
+      },
+      {
+        "seed": 2403,
+        "mode": "sampled",
+        "tiles": 459,
+        "starter": true,
+        "received": 2362,
+        "delivery": 3572,
+        "badges": 0
+      }
+    ]
+  ],
+  "archive": "runs/*_trial/training_result.json; runs/013_trial/evaluation.json; reports/heldout_validation/evaluation.json"
+}

@@ -1,0 +1,11 @@
+{
+  "best_evaluation": ".\\runs\\013_trial\\evaluation.json",
+  "best_video": ".\\runs\\013_trial\\evaluation.mp4",
+  "returns": 2,
+  "sampled_returns": 2,
+  "deterministic_returns": 0,
+  "total_training_actions": 18429080,
+  "training_hours": 6.0335680555555475,
+  "html": ".\\reports\\PREVIEW_RESULTS.html",
+  "text": ".\\reports\\PREVIEW_RESULTS.txt"
+}

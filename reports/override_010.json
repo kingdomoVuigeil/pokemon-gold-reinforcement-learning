@@ -1,0 +1,13 @@
+{
+  "parent_model": "./runs/009_trial/model.zip",
+  "duration_seconds": 1200,
+  "learning_rate": 0.00008,
+  "ent_coef": 0.006,
+  "imitation_run": "010_trial",
+  "demonstration_path": "assets/return_demonstration.npz",
+  "anchor_path": "assets/imitation_anchors.npz",
+  "imitation_updates": 1000,
+  "imitation_learning_rate": 0.001,
+  "imitation_anchor_weight": 1.0,
+  "reason": "Repeated PPO trials obtain the egg but fail the return quest. Warm-start the actor from 766 explicitly scripted ordinary-button examples that return the egg from the policy-reached post-egg state. Features and critic stay fixed during imitation; use a KL penalty on 1911 early-game observations to preserve parent behavior. Then continue PPO for the remaining 20-minute budget at lr 0.00008. The teacher is TRAINING DATA, not a learned result; see reports/return_demonstration/teacher.mp4 and notes.txt, and reports/imitation_anchors. Preserve warm_start.zip and evaluate the final neural policy unassisted from canonical New Bark. Imitation applies only to 010, not automatically every continuation."
+}

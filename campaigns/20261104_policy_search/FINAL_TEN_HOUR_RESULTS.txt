@@ -1,0 +1,47 @@
+POKEMON GOLD - FINAL TEN-HOUR POLICY REVIEW RESULTS
+Original window:2026-11-04T22:32:08UTC to2026-11-05T08:32:08UTC (09:32:08Berlin).
+Compiled:2026-11-05T08:34:07.335207+00:00
+The full-game objective was NOT achieved in a verified fresh run during this window.
+
+FINAL CANONICAL COMPARISON
+baseline     completed=2, interrupted=1, badges=[0, 0], actual Waterfall=0, Elite Four=[0, 0], Hall=0
+temperature  completed=2, interrupted=1, badges=[8, 8], actual Waterfall=1, Elite Four=[4, 0], Hall=0
+exploration  completed=2, interrupted=1, badges=[8, 8], actual Waterfall=1, Elite Four=[4, 0], Hall=0
+battle       completed=2, interrupted=1, badges=[8, 8], actual Waterfall=1, Elite Four=[4, 0], Hall=0
+hybrid       completed=2, interrupted=1, badges=[8, 8], actual Waterfall=2, Elite Four=[3, 4], Hall=0
+Completed candidate games:8. Actual eight badges:8. Verified Hall wins:0. Maximum strict Elite Four wins in completed OR preserved partial fresh evidence:4/4. Champion proof in any fresh evidence:False. Interrupted attempts:5; these are saved partial games, not completed evaluations or wins.
+
+WHAT IMPROVED
+The window began with reliable first-badge behavior and a post-Falkner plateau. Explicit scripted route/combat helpers now cover Egg/aide, Bugsy, Cut, Whitney, Morty and actual Surf, Cianwood medicine/Chuck/Jasmine, Rocket Hideout/Pryce, Radio Tower, Ice Path/HM07, Clair/Dragon Fang/Rising, then real Tohjo Waterfall/Victory Road/League preparation. Each stage has retained actual MP4s, plaintext changes, earned states and objective proof. Frozen neural model weights were not retrained. These are adaptive hybrid-controller experiments, not proof of a general learned game-playing policy or optimal speed.
+Before the final League revision, first two paired seeds earned strict Rising8/8 but learned Waterfall5/8. A separate third seed exposed2 Clair failures: combined previous-source Rising10/12, Waterfall learned9/12, both requirements7/12. Hybrid satisfied both3/3. These are small dependent development samples; do not claim universal reliability.
+
+SAVED-STATE DIAGNOSTICS (SEPARATE FROM FRESH RESULTS)
+The earned eight-badge continuation reached Indigo in4586actions with zero losses. The actual prepared League attempt then lost twice before an ordered Will/Koga/Bruno/Karen chain; the exact-state Lance continuation lost after546actions with Hall count0. These tests guided route/menu/recovery repairs and never counted as full-game wins. All seven diagnostic recordings, including failures, remain linked in LEAGUE_DIAGNOSTIC_AUDIT.
+
+REMAINING LIMITATIONS
+Lance combat preparation remains a demonstrated weakness in the diagnostic. The final first-seed temperature/exploration runs also exhausted healing items across retries and staged before Lance at68/197HP despite available cash; buying supplies only once was insufficient. Three earlier fresh runs lacked a Waterfall carrier; additional third-seed Clair failures skipped the XAttack helper's eligibility gate. No loss cap was raised to hide those failures. Canonical results above take precedence over all prepared tests. A completed budget or eight badges is not a Hall completion. The baseline action policy and checkpoint hashes remained unchanged; all five final lanes shared the measured81920-action budget and original deadline.
+Next justified experiments, not yet implemented or claimed successful: buy ThunderPunch during the existing Goldenrod visit and teach it after actual Blackthorn Cut deletion; separately compare bounded healing purchases/refills that account for actual failed League attempts. The report includes source-backed coverage and observed HP/item evidence, not a guarantee of beating Lance. The final window was kept bounded instead of starting an unvalidated revision too close to its cutoff.
+
+BEST ACTUAL FRESH VIDEO
+Video:.\campaigns\20261104_policy_search\hourly_reviews\20261105_093208_final\best_verified_rollout.mp4
+Plaintext run log:.\campaigns\20261104_policy_search\hourly_reviews\20261105_093208_final\best_run_notes.txt
+Original evaluation:.\campaigns\20261104_policy_search\sessions\20261105_091454_1731db\lanes\exploration\generation_0001\run_01\attempt_01\evaluation.json
+Selected:exploration game1, seed4110400; completed=True, badges=8, EliteFour=4, champion=False, Hall=False, completion_frames=None.
+Uncut actual canonical recording,24x playback,no audio. Includes losses and staging. No prepared save substituted. Frame inspection:.\campaigns\20261104_policy_search\hourly_reviews\20261105_093208_final\VISUAL_REVIEW.txt
+
+CHANGES AND EVIDENCE
+Final controller changes:.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\RESULTS.txt
+Final all-game metrics/MP4/log links:.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\fresh_summary.json
+Final prepared diagnostics:.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\LEAGUE_DIAGNOSTIC_AUDIT.txt
+Earlier stage-by-stage results:.\campaigns\20261104_policy_search\hourly_review_window.json
+Campaign progress:.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\CAMPAIGN_PROGRESS_SUMMARY.txt
+Next battle diagnosis:.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\NEXT_BATTLE_DECISION.txt
+Final checks:486 passed plus separately passed real canonical reset. Source/model/baseline verification:.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\fresh_source_validation.json
+
+SHUTDOWN
+Five workers are paused/stopped and their latest end states, MP4s and notes are saved. No Gold emulator experiment or trainer is active. The original ten-hour deadline is not extended. The hourly heartbeat was disabled with automation_update and verified PAUSED; confirmation is in automation_shutdown.json. No obsolete November2 automation was revived. The sibling PokemonRedExperiments project was not modified.
+
+INDEPENDENT FINAL AUDITS
+.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\SECOND_CANONICAL_FRESH_AUDIT.txt
+.\campaigns\20261104_policy_search\hourly_reviews\20261105_085900_review09\DEADLINE_PARTIAL_AUDIT.txt
+Final combined candidate sample:8/8 eight badges,5/8 actual Waterfall ascents,4/8 strict ordered Elite Four completion,0/8 Lance/Hall; two paired development seeds and correlated controller families. Five deadline-interrupted third games are separate partial evidence, never completed wins.

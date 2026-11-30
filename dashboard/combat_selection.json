@@ -1,0 +1,12 @@
+{
+  "model": ".\\dashboard\\jobs\\20261102_201633_f12eec\\combat_training_1\\model.zip",
+  "sha256": "27a62848790a688521277b54cd04e91b86b4550eaa712690fdec5e8989bff563",
+  "assessment": ".\\dashboard\\jobs\\20261102_201633_f12eec\\combat_check_1\\evaluation.json",
+  "quest_assessment": ".\\dashboard\\jobs\\20261102_213949_d80e8b\\combined_assessment\\evaluation.json",
+  "early_model": ".\\dashboard\\jobs\\20261102_203450_9f7d10\\model.zip",
+  "return_model": ".\\campaigns\\20261102_reliability\\return_runs\\001_context211\\model.zip",
+  "early_sha256": "b6f20831bfc699dca8be15191b9f6d9d96a0ae05f3b173acd7da174a0cd2cc4d",
+  "return_sha256": "64d9665343d9b96a9cfa7b1ba889d442063705f0609cc3638c4f1386cb201e93",
+  "label": "combat plus house-exit recovery",
+  "updated": 1793652633.0426998
+}

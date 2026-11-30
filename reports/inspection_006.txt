@@ -1,0 +1,35 @@
+TRIAL 006 VIDEO REVIEW / RETURN-GUIDE REVISION - 2026-11-02 06:20 BERLIN
+
+The full video shows both deterministic games trying to leave New Bark without a
+starter and remaining in the blocking dialogue ('Wait, GOLD!'). Their action logs
+contain no A presses. Sampled games reach levels 9 and 11; one also obtains the
+Mystery Egg. Neither returns it. Mean objective 42.72; no badge. The target failed.
+All 2049 frames decoded successfully. Training telemetry with level-21 Pokemon is
+not representative of these fresh fixed-horizon evaluation results.
+
+Trial 007 is testing the already-documented post-egg curriculum and capped combat
+rewards. Its currently observed return progress remains around Cherrygrove's east
+side. Keep this trial running, then retain its learning in the next 20-minute run.
+
+Next change: return-guide version 2 replaces coordinate-only progress with shortest
+static walkable-path distance. The old eastward coordinate guide could favor a
+blocked edge without rewarding the route around a wall or the correct exit row.
+The new guide derives terrain from the matching ROM disassembly's raw map blocks,
+tileset collision tables and collision permission table. It models directional
+ledge jumps, conservatively excludes side-wall tiles, and excludes relevant fixed
+NPC/fruit-tree cells. Dynamic NPC movement and dialogue are not solved by the guide.
+
+Cherrygrove guidance first approaches the rival's actual trigger at (33,6/7), as
+specified by its map script. After that scene ends, it points toward the east exit.
+Route 30 points toward its south exit, Route 29 toward its east exit, New Bark to
+Elm's door, and the lab to the adjacent conversation position. Rewards still only
+pay for each new best progress value, and only between receiving and giving the egg.
+This is an explicit privileged training aid, not policy-controlled pathfinding.
+It selects no game action and changes no health, position or story memory.
+
+Validation: derived local collision values match all four neighboring tiles read
+from the actual New Bark emulator state. All five guide maps have connected paths
+to their targets. The captured post-egg state correctly reports the pending rival
+scene and lies on the Route 30 return graph. Canonical evaluation retains guide
+version 1 with zero guide reward and the same fixed objective, so its actions and
+comparison protocol are not changed by this training-only revision.

@@ -1,0 +1,32 @@
+ADAPTIVE CHANGE DECISION - 2026-11-02 04:53 BERLIN
+
+Evidence: the recorded 043min interim reached the Mystery Egg in both sampled
+games but then stalled at Route 30's northern NPC blockade. At approximately
+63 minutes, the latest 100 training episodes still contain no third story
+milestone, no badge and no level above 5. The last full evaluation also showed
+deterministic interaction loops. More exploration reward alone is not addressing
+the requirement to return over already-visited ground or win battles.
+
+Decision: end this long chunk early at a safe checkpoint boundary and run its
+normal final four-game evaluation/video. It has already trained much longer than
+the two initial 20-minute trials. Preserve all models and record the actual elapsed
+duration; do not describe it as completing the originally planned two hours.
+
+The supervisor's existing STOP.flag mechanism is used ONLY as an agent-owned
+maintenance boundary. The file will contain a unique agent marker, and will be
+removed only after the trainer has saved, the final video has completed and the
+supervisor has exited, and only if its content still matches that marker. A user
+stop flag must never be overwritten or removed. No parallel trainer will be started.
+
+Next experiment: add a training-only, story-gated return-to-Elm guide. It rewards
+new best southward progress on Route 30, eastward progress through Cherrygrove and
+Route 29, and approach to Elm's lab after receiving the egg. Rewards are high-water
+marks, so going back and forth cannot repeatedly collect them. Add modest reward
+for actual enemy HP reduction during a battle and increase earned-XP emphasis.
+These changes target the two observed failures: retracing old ground and avoiding
+combat. They do not press buttons, teleport, alter health or edit story flags.
+
+Use a 20-minute trial to test the change, a similar confirmation if successful,
+then a longer run if confirmed. Keep the canonical New Bark evaluation, raw
+milestones and fixed comparison objective unchanged. Preserve checkpoint ancestry
+and all previous results, including failed deterministic runs.

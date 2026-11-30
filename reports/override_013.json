@@ -1,0 +1,7 @@
+{
+  "parent_model": "./runs/012_trial/model.zip",
+  "duration_seconds": 1200,
+  "learning_rate": 0.00004,
+  "ent_coef": 0.004,
+  "reason": "Continue the current return-specialist branch for another similar 20-minute trial, retaining the lab curriculum and house-exit handoff. The corrected-routing check of 011 completed the rival encounter in both sampled canonical games, but neither delivered the egg. Early trial012 telemetry has now shown two full post-egg-to-Elm deliveries (not canonical evaluation successes). Preserve this learning and the low learning rate rather than rolling back to model003. Inspect the completed 012 evaluation before classifying this as a confirmation or a further improvement attempt. No new imitation warm-start is enabled."
+}

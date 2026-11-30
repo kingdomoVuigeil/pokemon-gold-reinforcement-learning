@@ -1,0 +1,19 @@
+{
+  "parent_model": "./runs/010_trial/model.zip",
+  "duration_seconds": 1200,
+  "learning_rate": 0.00004,
+  "ent_coef": 0.003,
+  "start_states": ["post_egg.state"],
+  "episode_steps": 8192,
+  "stuck_reset_steps": 2048,
+  "terminate_on_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "evaluation_early_model": "./runs/009_trial/model.zip",
+  "imitation_run": "011_trial",
+  "demonstration_path": "assets/return_demonstrations_expanded.npz",
+  "anchor_path": "assets/imitation_anchors.npz",
+  "imitation_updates": 3000,
+  "imitation_learning_rate": 0.001,
+  "imitation_anchor_weight": 0.0,
+  "imitation_augment_copies": 2,
+  "reason": "The one-demonstration warm start failed both canonical and post-egg neural tests (see reports/inspection_010_imitation.txt). Expand to 13342 teacher-labeled examples from 13 recorded preparations, including six with exploratory movement and corrective labels. Add training-only visit-history augmentation. Use a staged neural policy: immutable model 009 before the egg flag, trained return specialist afterward; the hand-designed switch selects a network, never game buttons. Train only the return task with actual egg delivery ending each episode, and lower PPO learning rate/entropy. The frozen early policy prevents return updates from erasing earlier behavior. Evaluation remains unassisted from canonical New Bark with the same four seeds and 8192-action horizon. Scripted teacher runs and training accuracy are not policy successes."
+}

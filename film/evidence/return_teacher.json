@@ -1,0 +1,114 @@
+{
+  "success": true,
+  "actions": 802,
+  "examples": 766,
+  "frames": 202,
+  "metrics": {
+    "steps": 802,
+    "map": "ELMS_LAB",
+    "x": 4,
+    "y": 2,
+    "starter": true,
+    "party": 1,
+    "max_level": 5,
+    "level_sum": 5,
+    "experience_gain": 41,
+    "trainers_defeated": 0,
+    "battle_mode": 0,
+    "cherrygrove_scene": 0,
+    "enemy_damage_total": 36,
+    "trainer_damage_total": 18,
+    "return_progress_max": 6.0,
+    "badges": 0,
+    "story_count": 1,
+    "story_events": [
+      "EVENT_GAVE_MYSTERY_EGG_TO_ELM"
+    ],
+    "unique_tiles": 185,
+    "unique_maps": 5,
+    "visited_maps": [
+      "CHERRYGROVE_CITY",
+      "ELMS_LAB",
+      "NEW_BARK_TOWN",
+      "ROUTE_29",
+      "ROUTE_30"
+    ],
+    "deaths": 1,
+    "idle_steps": 0,
+    "objective": 31.85,
+    "shaped_return": 15.378000000000005,
+    "start_state": "post_egg.state"
+  },
+  "trace": [
+    {
+      "step": 1,
+      "map": "ROUTE_30",
+      "x": 17,
+      "y": 6,
+      "battle": 0,
+      "script": 1,
+      "action": 4,
+      "scene": 1
+    },
+    {
+      "step": 129,
+      "map": "ROUTE_30",
+      "x": 17,
+      "y": 15,
+      "battle": 1,
+      "script": 1,
+      "action": 4,
+      "scene": 1
+    },
+    {
+      "step": 257,
+      "map": "ROUTE_30",
+      "x": 17,
+      "y": 15,
+      "battle": 1,
+      "script": 1,
+      "action": 4,
+      "scene": 1
+    },
+    {
+      "step": 385,
+      "map": "CHERRYGROVE_CITY",
+      "x": 33,
+      "y": 7,
+      "battle": 0,
+      "script": 1,
+      "action": 4,
+      "scene": 1
+    },
+    {
+      "step": 513,
+      "map": "CHERRYGROVE_CITY",
+      "x": 33,
+      "y": 7,
+      "battle": 2,
+      "script": 1,
+      "action": 4,
+      "scene": 1
+    },
+    {
+      "step": 641,
+      "map": "ROUTE_29",
+      "x": 31,
+      "y": 13,
+      "battle": 0,
+      "script": 0,
+      "action": 3,
+      "scene": 0
+    },
+    {
+      "step": 769,
+      "map": "ELMS_LAB",
+      "x": 4,
+      "y": 2,
+      "battle": 0,
+      "script": 1,
+      "action": 4,
+      "scene": 0
+    }
+  ]
+}

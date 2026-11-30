@@ -1,0 +1,21 @@
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 4,
+  "learning_rate": 0.0003,
+  "ent_coef": 0.008,
+  "start_states": [
+    "new_bark.state"
+  ],
+  "exploration_reward": 0.02,
+  "map_reward": 0.5,
+  "story_reward": 12.0,
+  "xp_reward": 0.002,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 2048,
+  "episode_steps": 32768,
+  "seed": 345,
+  "parent_model": ".\\runs\\002_trial\\model.zip",
+  "reason": "Two consecutive trials passed. Continue the best checkpoint for a longer, up-to-two-hour chunk.",
+  "duration_seconds": 7200
+}

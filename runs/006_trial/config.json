@@ -1,0 +1,28 @@
+{
+  "n_envs": 8,
+  "n_steps": 1024,
+  "n_epochs": 6,
+  "learning_rate": 9.6e-05,
+  "ent_coef": 0.00864,
+  "start_states": [
+    "new_bark.state",
+    "new_bark.state",
+    "new_bark.state",
+    "route29_battle.state"
+  ],
+  "exploration_reward": 0.015,
+  "map_reward": 0.5,
+  "story_reward": 12.0,
+  "xp_reward": 0.01,
+  "idle_penalty": 0.002,
+  "stuck_reset_steps": 4096,
+  "episode_steps": 32768,
+  "seed": 648,
+  "return_home_reward": 5.0,
+  "battle_damage_reward": 0.05,
+  "required_story_event": "EVENT_GAVE_MYSTERY_EGG_TO_ELM",
+  "required_story_successes": 2,
+  "parent_model": "./runs/005_trial/model.zip",
+  "reason": "The contextual return/combat trial missed its configured progress criterion. Retain that curriculum, lower the learning rate and modestly restore exploration for a new 20-minute attempt.\nInspection override: Trial 004 learned wild combat but lost navigation quality. Trial 005 tests a more conservative update from base model 003. For this next attempt, continue trial 005's resulting checkpoint so new combat knowledge is retained instead of repeatedly rolling back to the pre-combat model. Preserve all prior models and use the unchanged canonical evaluation and return-to-Elm requirement. See reports/inspection_004.txt.",
+  "duration_seconds": 1200
+}

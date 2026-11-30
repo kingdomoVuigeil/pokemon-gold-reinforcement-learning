@@ -1,0 +1,28 @@
+LONG-RUN INTERIM REVIEW - 2026-11-02 04:34 BERLIN
+
+Checkpoint: runs/003_trial/checks/043min/model.zip, preserved from the periodic
+checkpoint around 42-43 minutes into trial 003. Full canonical four-game evaluation
+and actual MP4 saved beside it. All 2049 video frames decoded successfully.
+
+Result: both sampled games acquired a starter and received the Mystery Egg from
+Mr. Pokemon. This verifies the new milestone reported by the training workers.
+Fixed mean objective: 42.3925, compared with 35.8225 after trial 002. The two sampled
+games finish on Route 30 at x4,y26, against the NPCs blocking the northern route.
+Representative frames confirm the location and the repeated lack of further travel.
+
+Both deterministic games still fail before starter selection: they press A 8160
+times out of 8192 actions, facing the table in Elm's lab. They are not completing
+the required interaction. Do not present the sampled successes as deterministic
+success. Both sampled starters remain level 5, with 135 total acquired experience
+(the starter's initial amount), zero newly defeated trainers and zero badges.
+
+Decision: continue the requested long run, since it has learned an additional
+real story milestone. No active training settings are changed. Watch specifically
+for returning the egg to Elm and actual combat progression. Repeatedly collecting
+the egg and then pressing toward the blocked northern path is a plausible new
+plateau. If that persists, a training-only return-to-Elm curriculum or contextual
+waypoint reward is a better next experiment than adding more undirected exploration.
+Canonical evaluation must remain unchanged and any such aid must be documented.
+
+The interim does not replace trial 003's required final recorded evaluation.
+It is not incorporated into the supervisor's full-trial pass sequence.

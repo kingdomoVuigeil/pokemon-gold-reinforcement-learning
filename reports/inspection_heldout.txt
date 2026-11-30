@@ -1,0 +1,9 @@
+FRESH-SEED VALIDATION — 2 NOVEMBER, 09:49 BERLIN
+
+The selected trial013 policy/configuration was fixed before this test and was not changed after seeing it. Four new canonical seeds2400–2403 used the same8192-action horizon, two deterministic and two sampled games. Complete video, configuration, checkpoint SHA256 and objective metrics are under reports/heldout_validation.
+
+Result:1/4games delivered the Mystery Egg (1/2sampled,0/2deterministic), compared with2/4on the earlier fixed-seed check. The successful sampled game delivered at action3572 and reached level9. The other sampled game acquired its egg at5100 but did not finish leaving Mr. Pokemon's house until8035, leaving only157actions before the horizon; it ended on Route30 without delivery. Both deterministic games again stalled outside Elm's lab without starters. Zero badges.
+
+Inspected frames4097 and8192. The successful sampled game is at Elm with post-delivery dialogue; the other is in a wild battle on Route30. The named event flags/action timestamps agree. Every MP4 frame decoded successfully.
+
+Conclusion: the first quest is learned in some sampled playthroughs, but the complete agent is not reliably successful. The frozen early-game policy is a major remaining bottleneck: deterministic lab entry fails, and sampled early play can consume most of the horizon. The return specialist's curriculum success must not be presented as full-agent reliability. The morning training cutoff has passed; do not launch more training. Preserve/report this less favorable validation rather than selecting another checkpoint based on these results.
