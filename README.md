@@ -2,7 +2,7 @@
 
 A Pokémon Gold agent learned to collect the Mystery Egg using screenshots, a local map of visited tiles, and game-state observations. Reaching the Hall of Fame took a different controller. The later experiments paired frozen neural policies with code for route planning, battles, recovery, and field moves.
 
-[Watch the featured full-game replay](https://drive.google.com/file/d/1YEwRxVUka061PbhLL8NWI5ZiITyXBJG7/view) · [Read the final experiment report](FINAL_RESULTS_20261105_SEVEN_HOURS.txt) · [Download the training archive](https://github.com/kingdomoVuigeil/pokemon-gold-reinforcement-learning/releases/tag/training-archive-v1)
+[Watch the documentary on YouTube](https://www.youtube.com/watch?v=tjbK8AQWauo) · [Watch the featured full-game replay](https://drive.google.com/file/d/1YEwRxVUka061PbhLL8NWI5ZiITyXBJG7/view) · [Read the final experiment report](FINAL_RESULTS_20261105_SEVEN_HOURS.txt) · [Download the training archive](https://github.com/kingdomoVuigeil/pokemon-gold-reinforcement-learning/releases/tag/training-archive-v1)
 
 ## What happened in training
 
