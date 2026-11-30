@@ -59,4 +59,25 @@ Copy-Item runs/001_trial/config.json local-runs/first-trial/config.json
 
 Each ZIP on the release page is independently extractable and preserves repository-relative paths. Extract the volumes you need into the repository root. For a complete copy, extract all the ZIP volumes there. `FILE-INDEX.tsv.gz` lists each training file, its location in Git or a named volume, its uncompressed size, and its SHA-256. `SHA256SUMS.txt` lists the release downloads so you can verify them. [Release downloads](https://github.com/kingdomoVuigeil/pokemon-gold-reinforcement-learning/releases/tag/training-archive-v1)
 
+The archive preserves **177,587 training files**. The 133 ZIP volumes total **26.65 GiB**. A full checkout with extracted data takes about 33 GiB, plus space for the downloads. For a single trial, look up its path in the file index and download the named volume.
+
+To fetch the full set with GitHub CLI and extract it from the repository root in PowerShell, run the following. Checksums cover the ZIPs and the file index. [GitHub CLI download reference](https://cli.github.com/manual/gh_release_download)
+
+```powershell
+gh release download training-archive-v1 --dir ../gold-training-downloads --skip-existing
+if ($LASTEXITCODE -ne 0) { throw "Download interrupted. Run the download command again." }
+$downloads = Get-Item ../gold-training-downloads
+Get-Content (Join-Path $downloads.FullName SHA256SUMS.txt) | ForEach-Object {
+    $expected, $name = $_ -split '  ', 2
+    $file = Join-Path $downloads.FullName $name
+    if ((Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash -ne $expected) {
+        throw "Checksum mismatch for $name"
+    }
+}
+Get-ChildItem -LiteralPath $downloads.FullName -Filter '*.zip' | ForEach-Object {
+    tar -xf $_.FullName
+    if ($LASTEXITCODE -ne 0) { throw "Extraction failed for $($_.Name)" }
+}
+```
+
 The archive covers experimental inputs, code, and saved outputs. Machine-specific path prefixes were shortened in text files. Original machines' Python installations, transient locks and caches, personal automation settings, the commercial ROM, and documentary editing workspaces are outside the training archive. Pokémon and the game assets belong to their respective owners. Third-party reference code is pinned to the original repositories. [pret/pokegold](https://github.com/pret/pokegold) · [gymboy](https://github.com/nobodyPerfecZ/gymboy)
